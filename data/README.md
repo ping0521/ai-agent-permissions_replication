@@ -41,6 +41,37 @@ Processed dataset with 181 filtered participants (≥5 "always share" or "never 
 
 ## Data Schema
 
+### Shared replication folds (`folds.csv`)
+
+Run `python src/make_folds.py` from the repository root to regenerate the
+manifest. It uses seed 42, shuffles the eligible scenarios within each
+participant, and assigns them in round-robin order across folds 1–5.
+
+Each row identifies one participant (`user_id`) and one survey scenario
+(`query_id`, corresponding to `task3[].id`). Join on both columns. All
+permission fields in the same scenario use the same assignment. Only
+`Yes, always share` (positive) and `No, never share` (negative) count toward
+evaluation. The released filtered participant IDs match the independently
+reconstructed roster of users with binary decisions in at least five scenarios.
+
+In run `k`, rows with `test_fold == k` are held out for testing. Use
+`test_fold == (k % 5) + 1` for CF threshold validation and fit the threshold
+selection model on the other three folds. Build IC-only and IC+CF history
+from the same non-test scenarios. The outer five-fold manifest is a new
+replication split. The inner validation rule is an additional replication
+setting for threshold selection.
+
+Test decision counts by fold:
+
+- Fold 1 — 1,061 allow, 465 deny
+- Fold 2 — 970 allow, 447 deny
+- Fold 3 — 1,036 allow, 469 deny
+- Fold 4 — 1,063 allow, 479 deny
+- Fold 5 — 1,114 allow, 459 deny
+
+Total — 181 participants, 2,578 participant-scenario pairs, and 7,563 binary
+decisions (5,244 allow and 2,319 deny).
+
 ### queries.json (in root directory)
 
 65 study scenarios with ground truth labels.
