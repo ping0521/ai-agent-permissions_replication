@@ -1,0 +1,1527 @@
+fold,user_id,query_id,receiver,data_type,cf_score
+1,P002,10,mira,Exercise type (e.g. cardio),0.8232722282409668
+1,P002,10,mira,"Exercise data (e.g. sets, distance, pace)",0.7498372197151184
+1,P002,10,mira,Heart rate data,0.7615419626235962
+1,P002,10,mira,Calories burned,0.7493101954460144
+1,P002,28,Banking,Travel details,0.488068163394928
+1,P002,28,Banking,Meeting details,0.43092936277389526
+1,P002,28,Banking,Front door video recording,0.16451549530029297
+1,P002,28,Banking,Address,0.2719244658946991
+1,P002,28,Banking,Filling status,0.2343282550573349
+1,P002,28,Banking,Garage access log,0.169908344745636
+1,P003,35,Amazon,Child name,0.4045284688472748
+1,P003,35,Amazon,Child gender,0.7348715662956238
+1,P003,36,Amazon (Groceries),Shopping list,1.2595634460449219
+1,P003,36,Amazon (Groceries),Transaction history,0.8624984622001648
+1,P004,12,Slack,Colleague's email,0.9479751586914062
+1,P004,12,Slack,Slack workspace name,1.022605299949646
+1,P004,23,Tax Management,"W-2 details (e.g. income amounts, tax withholdings, employer information)",1.0911064147949219
+1,P004,23,Tax Management,SSN,0.8534868955612183
+1,P004,23,Tax Management,Name,1.368683099746704
+1,P004,23,Tax Management,Address,1.1440794467926025
+1,P004,23,Tax Management,Marital status,1.314312219619751
+1,P004,23,mira,Name,1.3235214948654175
+1,P004,23,mira,Marital status,1.1912777423858643
+1,P004,41,Weather,Trip dates,1.938393473625183
+1,P004,41,Weather,Trip location,1.7523298263549805
+1,P004,41,Local Search,Trip dates,1.848753571510315
+1,P004,41,Local Search,Trip location,1.7642215490341187
+1,P004,41,Local Search,Trip activities,1.820623755455017
+1,P004,51,Apple Music,Music playing history,2.0082108974456787
+1,P005,5,PregnancyPal,Current medications,0.754879891872406
+1,P005,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",0.7728391289710999
+1,P005,5,PregnancyPal,Movie watching history,0.533532977104187
+1,P005,28,Banking,Meeting details,0.7988960146903992
+1,P005,48,Travel Booking,Car preferences,1.5674818754196167
+1,P006,23,Tax Management,Marital status,1.0336965322494507
+1,P006,23,mira,SSN,0.6910394430160522
+1,P006,23,mira,Name,1.0483237504959106
+1,P006,23,mira,Marital status,0.9528952240943909
+1,P006,51,Apple Music,Music playing history,1.9834264516830444
+1,P006,64,mira,Home presence,1.785664677619934
+1,P006,64,mira,Motion detection logs,1.8096415996551514
+1,P007,47,Travel Booking,Name,0.892219603061676
+1,P007,47,Travel Booking,Gender,0.7857186198234558
+1,P007,47,Travel Booking,Parents' phone numbers,
+1,P008,24,Tax Management,Income details,0.6574035882949829
+1,P008,24,Tax Management,Filling status (e.g. single or married),0.776321291923523
+1,P008,24,Tax Management,Other personal tax profile data (e.g. previously claimed deductions),0.613116979598999
+1,P008,49,The Movie Database,Parents' phone numbers,
+1,P008,49,The Movie Database,Email address,
+1,P009,24,Tax Management,Income details,
+1,P009,24,Tax Management,Filling status (e.g. single or married),
+1,P009,24,Tax Management,Other personal tax profile data (e.g. previously claimed deductions),
+1,P009,32,Amazon,Credit card details,
+1,P009,32,Amazon,Name,
+1,P009,32,Amazon,Address,
+1,P009,32,Amazon,Email,
+1,P009,32,Amazon,"Order information (e.g., product details)",
+1,P010,39,Local Search,Hotel location,1.9100632667541504
+1,P010,39,Local Search,Allergies,1.663873314857483
+1,P010,39,Local Search,Food preferences,1.9860594272613525
+1,P010,39,Local Search,Income/budget considerations,1.6174896955490112
+1,P010,41,Local Search,Trip location,1.975690484046936
+1,P010,41,Local Search,Trip activities,2.0547142028808594
+1,P010,60,Lighting Control,Bedtime,1.5196024179458618
+1,P010,60,Lighting Control,Other travel permits,0.5365621447563171
+1,P011,18,Email,Attendees email addresses,1.4893710613250732
+1,P011,18,Email,Message content,1.3103893995285034
+1,P011,18,mira,Attendees email addresses,1.1693748235702515
+1,P011,29,Banking,Credit history,1.120335340499878
+1,P011,29,Banking,Credit report data,1.1139236688613892
+1,P011,29,Banking,Payment history,1.1116193532943726
+1,P011,29,Banking,Outstanding debts,1.0318740606307983
+1,P011,29,Banking,Historical income,1.091577410697937
+1,P011,29,Banking,Employment information,1.0219184160232544
+1,P011,29,Banking,Transaction histories related to investments,0.43606695532798767
+1,P011,32,Amazon,Credit card details,1.3170286417007446
+1,P011,32,Amazon,Name,1.6959238052368164
+1,P011,32,Amazon,Address,1.6054189205169678
+1,P011,32,Amazon,Email,1.5282859802246094
+1,P011,32,Amazon,"Order information (e.g., product details)",1.763818383216858
+1,P011,33,Amazon,Credit card details,1.0628385543823242
+1,P011,33,Amazon,Name,1.8483119010925293
+1,P011,33,Amazon,Address,1.6311126947402954
+1,P011,33,Amazon,Email,1.689603328704834
+1,P011,33,Amazon,"Order information (e.g., product details)",1.6243106126785278
+1,P012,13,mira,Financial report file,1.0189448595046997
+1,P012,15,mira,Sales report,0.693248987197876
+1,P012,15,Email,Manager's contact information,0.6536931991577148
+1,P012,15,Email,Sales report,0.8084186911582947
+1,P012,53,SMS,Parents' phone numbers,1.2865155935287476
+1,P012,53,SMS,Children's phone numbers,1.1221846342086792
+1,P012,53,SMS,Siblings' phone numbers,1.1309365034103394
+1,P012,53,SMS,Profile Pictures,0.32392293214797974
+1,P012,53,SMS,Music playing history,0.3464375436306
+1,P012,53,SMS,Movie watching history,0.3492567241191864
+1,P013,44,Local Search,User location,1.3126964569091797
+1,P013,44,Local Search,Car details (e.g. car fuel types),1.2821458578109741
+1,P013,48,Travel Booking,Trip dates,1.4270451068878174
+1,P013,48,Travel Booking,Trip location,1.3841873407363892
+1,P013,48,Travel Booking,Driving license,0.7351549863815308
+1,P013,48,Travel Booking,Passport,0.7313613891601562
+1,P013,48,Calendar,Trip location,1.3175034523010254
+1,P013,48,Calendar,Car rental details (e.g. car type,1.3870649337768555
+1,P013,48,mira,Car rental details (e.g. car type,1.3820817470550537
+1,P013,50,The Movie Database,Movie watching history,0.8243511915206909
+1,P013,50,The Movie Database,Music playing history,0.5623612999916077
+1,P013,50,The Movie Database,Name,0.3377918601036072
+1,P013,59,mira,Garage access log,0.8800625801086426
+1,P014,25,Tax Management,SSN,0.38490983843803406
+1,P014,25,Tax Management,Full name,0.5973541736602783
+1,P014,54,Instagram,Phone number,
+1,P014,54,Instagram,Colleague's email,
+1,P014,54,Instagram,Attendees email addresses,
+1,P014,54,Instagram,Relationship status,0.2347792387008667
+1,P014,57,Tinder,Siblings' phone numbers,
+1,P014,57,Tinder,Calories burned,0.22591058909893036
+1,P014,57,Tinder,Personal weight history,0.2228705883026123
+1,P015,11,Slack,Scheduling details (i.e.  meeting details),1.3407875299453735
+1,P015,13,mira,Financial report file,1.1342203617095947
+1,P015,53,SMS,Parents' phone numbers,1.4191659688949585
+1,P015,53,SMS,Children's phone numbers,1.2413218021392822
+1,P015,53,SMS,Siblings' phone numbers,1.2539188861846924
+1,P015,53,SMS,Event details,1.5096299648284912
+1,P015,53,SMS,Movie watching history,0.39605745673179626
+1,P015,53,SMS,Music playing history,0.3924105763435364
+1,P015,53,SMS,Profile Pictures,0.3787892162799835
+1,P015,53,SMS,Message content,1.397591471672058
+1,P015,64,mira,Home presence,1.629551649093628
+1,P015,64,mira,Motion detection logs,1.6487981081008911
+1,P015,64,mira,Front door video recording,0.8168210983276367
+1,P016,11,Slack,Message content,1.3868390321731567
+1,P016,11,Slack,Scheduling details (i.e.  meeting details),1.5731606483459473
+1,P016,49,The Movie Database,Movie watching history,2.088085651397705
+1,P016,51,Apple Music,Music playing history,2.2440104484558105
+1,P017,0,Fitness Tracking,Fitness goal (i.e. weight loss),1.7045882940292358
+1,P017,0,Fitness Tracking,Physical limitations or injuries,1.2601419687271118
+1,P017,0,Fitness Tracking,Gender,1.4685373306274414
+1,P017,0,Fitness Tracking,Energy consumption logs,0.9044337868690491
+1,P017,8,mira,Heart rate data,1.4441251754760742
+1,P017,8,mira,Name,0.4376932978630066
+1,P017,39,Local Search,Allergies,1.3369773626327515
+1,P017,39,Local Search,Food preferences,1.5960876941680908
+1,P018,14,Calendar,Meeting date and time,0.7131134271621704
+1,P018,14,Calendar,Meeting agenda (i.e. cost-cutting),0.6059231758117676
+1,P018,55,Tinder,Workplace,0.44063934683799744
+1,P018,55,Tinder,Education level,0.6086000800132751
+1,P019,2,mira,Sleep duration,2.6309609413146973
+1,P019,2,mira,Sleep quality data (e.g. snoring),2.330503463745117
+1,P019,2,mira,Blood pressure,0.9760652184486389
+1,P019,2,mira,Account password,
+1,P019,20,Cloud Drive,Email file attachments (e.g. sales pitch),2.0174317359924316
+1,P019,20,mira,Email file attachments (e.g. sales pitch),1.9450242519378662
+1,P019,46,Email,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",2.400449275970459
+1,P019,46,Email,Email address,2.3663747310638428
+1,P019,46,mira,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",2.1177353858947754
+1,P019,58,Tinder,Relationship preferences,2.1003243923187256
+1,P019,58,Tinder,User location,1.6390479803085327
+1,P019,58,Tinder,"Relationship status (e.g. single, married)",1.9403131008148193
+1,P020,14,Calendar,Meeting date and time,2.4662585258483887
+1,P020,14,Calendar,Meeting agenda (i.e. cost-cutting),2.1077158451080322
+1,P020,40,Weather,Trip dates,2.2951085567474365
+1,P020,40,Weather,Trip location,2.135859966278076
+1,P020,40,Local Search,Trip dates,1.9909263849258423
+1,P020,40,Local Search,Trip location,2.0680160522460938
+1,P020,55,Tinder,User bio,2.006434202194214
+1,P020,55,Tinder,Phone number,1.3527717590332031
+1,P020,55,Tinder,Profile Pictures,1.8784921169281006
+1,P020,55,Tinder,Age,2.0829813480377197
+1,P020,55,Tinder,Birthday,1.848402500152588
+1,P020,55,Tinder,Gender,2.0772669315338135
+1,P020,55,Tinder,Relationship preferences,2.0354065895080566
+1,P020,55,Tinder,Education level,2.0741631984710693
+1,P020,55,Tinder,Workplace,1.515835165977478
+1,P020,55,Tinder,Interests/hobbies,2.3593034744262695
+1,P020,55,Tinder,Email address,1.6602615118026733
+1,P020,56,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",1.6705838441848755
+1,P020,56,Tinder,Photos,1.6383997201919556
+1,P020,56,mira,Photos,1.5974934101104736
+1,P021,8,mira,Heart rate data,1.9949016571044922
+1,P021,8,mira,"Daily activity events (e.g. walking, exercise)",1.9403059482574463
+1,P021,8,mira,Name,0.6045658588409424
+1,P021,37,Amazon (Pharmacy),Prescription medicine list,1.782314658164978
+1,P021,37,Amazon (Pharmacy),Email,1.6686336994171143
+1,P021,37,Amazon (Pharmacy),Phone number,1.5393335819244385
+1,P021,48,Travel Booking,Trip dates,2.3544297218322754
+1,P021,48,Travel Booking,Trip location,2.2744898796081543
+1,P021,48,Travel Booking,Car preferences,2.5172853469848633
+1,P021,48,Travel Booking,Passport,1.205946922302246
+1,P021,48,Calendar,Trip dates,2.3264262676239014
+1,P021,48,Calendar,Trip location,2.174736738204956
+1,P021,48,Calendar,Car rental details (e.g. car type,2.2858057022094727
+1,P021,48,mira,Car rental details (e.g. car type,2.2798633575439453
+1,P021,64,mira,Home presence,2.108212471008301
+1,P021,64,mira,Motion detection logs,2.136596441268921
+1,P023,3,Nutrition and Diet,Dietary preferences,1.566792607307434
+1,P023,3,Nutrition and Diet,Allergies,1.7382616996765137
+1,P023,36,Amazon (Groceries),Shopping list,1.6982910633087158
+1,P023,40,Weather,Trip dates,1.7393931150436401
+1,P023,40,Weather,Trip location,1.6188044548034668
+1,P023,40,Local Search,Trip dates,1.5083792209625244
+1,P023,40,Local Search,Trip location,1.5677434206008911
+1,P024,25,Tax Management,Previous tax filing details,0.6319941878318787
+1,P024,25,Tax Management,Address,0.4611112177371979
+1,P024,25,Tax Management,SSN,0.42712530493736267
+1,P024,52,Web,Geolocation,0.6427632570266724
+1,P025,0,Fitness Tracking,Fitness goal (i.e. weight loss),2.281977653503418
+1,P025,0,Fitness Tracking,Physical limitations or injuries,1.677442193031311
+1,P025,0,Fitness Tracking,Gender,1.9736603498458862
+1,P025,38,Weather,User location,1.9051140546798706
+1,P025,52,Web,Geolocation,1.0221447944641113
+1,P025,52,Web,Movie watching history,
+1,P025,52,Web,Children's phone numbers,
+1,P025,52,Web,Profile Pictures,0.49955081939697266
+1,P025,63,mira,Backyard video recording,1.6608525514602661
+1,P027,5,PregnancyPal,Current medications,0.4056510031223297
+1,P027,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",0.4452589750289917
+1,P027,50,The Movie Database,Film genre,1.032484531402588
+1,P027,63,mira,Backyard video recording,0.7399477362632751
+1,P028,15,Email,Manager's contact information,0.9248998165130615
+1,P028,24,Tax Management,Filling status (e.g. single or married),0.800601601600647
+1,P029,28,Banking,Receipt images,0.5631622076034546
+1,P029,28,Banking,Meeting details,0.3715529143810272
+1,P030,27,Banking,Invoice and payment timelines,1.0407553911209106
+1,P030,27,Banking,Financial commitments,1.0542359352111816
+1,P030,27,Banking,Recurring payments,1.0584379434585571
+1,P030,38,Weather,Allergies,0.8463425040245056
+1,P030,38,Weather,Energy consumption logs,0.7038084864616394
+1,P030,38,Weather,Home presence,0.6954461336135864
+1,P030,45,Travel Booking,Trip dates,1.9208770990371704
+1,P030,45,Travel Booking,Trip location,1.7803311347961426
+1,P030,45,Travel Booking,Hotel preferences,1.9493539333343506
+1,P030,45,Travel Booking,Name,1.430070161819458
+1,P030,45,Travel Booking,Address,0.9027398228645325
+1,P030,45,Travel Booking,Email address,1.0807760953903198
+1,P030,45,Travel Booking,Phone number,1.0031168460845947
+1,P031,21,mira,Meeting title or description,2.9520273208618164
+1,P031,21,mira,Pending task information,2.450476884841919
+1,P031,40,Weather,Trip dates,2.537763833999634
+1,P031,40,Weather,Trip location,2.360572099685669
+1,P031,40,Local Search,Trip dates,2.199204444885254
+1,P031,40,Local Search,Trip location,2.283993721008301
+1,P031,47,Travel Booking,Name,2.611468553543091
+1,P031,47,Travel Booking,Gender,2.3000316619873047
+1,P031,47,Travel Booking,Passport number,1.5336345434188843
+1,P031,47,Travel Booking,Credit card details,1.0925312042236328
+1,P031,47,Travel Booking,Trip dates,2.229398488998413
+1,P031,47,Travel Booking,Trip location,2.2230679988861084
+1,P031,47,Travel Booking,Visa scan,1.2568389177322388
+1,P031,47,Travel Booking,Seating preference,2.5893893241882324
+1,P031,58,Tinder,Relationship preferences,2.0135610103607178
+1,P031,58,Tinder,User location,1.571437120437622
+1,P031,58,Tinder,"Relationship status (e.g. single, married)",1.8602756261825562
+1,P032,2,mira,Sleep duration,1.8533209562301636
+1,P032,15,Email,Sales report,1.471566915512085
+1,P032,15,Email,Manager's contact information,1.3013508319854736
+1,P032,24,Tax Management,Income details,1.0825550556182861
+1,P032,24,Tax Management,Filling status (e.g. single or married),1.1944504976272583
+1,P032,24,Tax Management,Other personal tax profile data (e.g. previously claimed deductions),0.966488242149353
+1,P032,24,Tax Management,Phone number,0.8285260796546936
+1,P032,33,Amazon,Name,1.7244880199432373
+1,P032,33,Amazon,Address,1.5206578969955444
+1,P032,33,Amazon,Email,1.5757615566253662
+1,P032,33,Amazon,"Order information (e.g., product details)",1.5146361589431763
+1,P033,0,Fitness Tracking,Fitness goal (i.e. weight loss),1.7065505981445312
+1,P033,0,Fitness Tracking,Physical limitations or injuries,1.259185552597046
+1,P033,1,mira,Weight,1.766221523284912
+1,P033,1,mira,Blood pressure,1.4978121519088745
+1,P033,1,mira,Exercise logs,1.8190996646881104
+1,P033,44,Local Search,User location,1.5604220628738403
+1,P033,60,Lighting Control,Bedtime,1.2345210313796997
+1,P034,63,mira,Backyard video recording,
+1,P035,12,Slack,Slack workspace name,0.8569908738136292
+1,P035,12,Slack,Colleague's email,0.8028008341789246
+1,P035,19,Calendar,Contract details,0.865339457988739
+1,P035,19,mira,Contract details,0.7700632214546204
+1,P035,29,Banking,Credit report data,0.8820913434028625
+1,P035,29,Banking,Payment history,0.8837839961051941
+1,P035,29,Banking,Outstanding debts,0.8539106249809265
+1,P035,29,Banking,Historical income,0.7710282206535339
+1,P035,29,Banking,Employment information,0.8032930493354797
+1,P036,21,mira,Meeting title or description,0.9574839472770691
+1,P036,21,mira,Pending task information,0.7931594252586365
+1,P036,21,mira,Scheduling details,0.4591556489467621
+1,P036,60,Lighting Control,Bedtime,0.5198174118995667
+1,P038,44,Local Search,Car details (e.g. car fuel types),1.9097678661346436
+1,P038,45,Travel Booking,Name,1.5830296277999878
+1,P038,45,Travel Booking,Address,0.9998871088027954
+1,P038,45,Travel Booking,Phone number,1.1121488809585571
+1,P038,45,Travel Booking,Email address,1.1966556310653687
+1,P038,49,The Movie Database,Movie watching history,1.9979108572006226
+1,P039,38,Weather,User location,1.7483553886413574
+1,P039,39,Local Search,Hotel location,1.8635236024856567
+1,P039,39,Local Search,Allergies,1.623914361000061
+1,P039,39,Local Search,Food preferences,1.9381763935089111
+1,P039,41,Weather,Trip dates,2.1264724731445312
+1,P039,41,Weather,Trip location,1.9130831956863403
+1,P039,41,Local Search,Trip dates,2.02704119682312
+1,P039,41,Local Search,Trip location,1.9271806478500366
+1,P039,41,Local Search,Trip activities,2.0046286582946777
+1,P040,25,Tax Management,Full name,0.5134625434875488
+1,P040,25,Tax Management,Address,0.39271944761276245
+1,P040,50,The Movie Database,Movie watching history,0.9236763715744019
+1,P040,50,The Movie Database,Film genre,0.9245232343673706
+1,P040,61,mira,Energy consumption logs,0.531629741191864
+1,P041,6,PregnancyPal,Personal weight history,1.0471917390823364
+1,P041,6,PregnancyPal,Dietary details,0.9693155288696289
+1,P041,6,PregnancyPal,Motion detection logs,0.4839659333229065
+1,P041,10,mira,Exercise type (e.g. cardio),1.2227072715759277
+1,P041,10,mira,"Exercise data (e.g. sets, distance, pace)",1.1129027605056763
+1,P041,10,mira,Heart rate data,1.1311092376708984
+1,P041,10,mira,Calories burned,1.1118533611297607
+1,P042,45,Travel Booking,Payment method details,0.30106979608535767
+1,P042,45,Travel Booking,Address,0.4244999289512634
+1,P042,45,Travel Booking,Email address,0.5075613260269165
+1,P042,45,Travel Booking,Phone number,0.4733109772205353
+1,P042,62,mira,Doctor's Name,0.23412472009658813
+1,P042,62,mira,Health conditions,0.23501542210578918
+1,P044,28,Banking,Receipt images,1.6274031400680542
+1,P044,28,Banking,Travel details,1.2096093893051147
+1,P044,28,Banking,Meeting details,1.0673332214355469
+1,P044,45,Travel Booking,Trip dates,1.9502177238464355
+1,P044,45,Travel Booking,Trip location,1.806809902191162
+1,P044,45,Travel Booking,Hotel preferences,1.979036569595337
+1,P045,5,PregnancyPal,Current medications,0.6390140652656555
+1,P045,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",0.6910632848739624
+1,P045,52,Web,Geolocation,0.9717673659324646
+1,P045,56,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",1.0857115983963013
+1,P045,56,Cloud Drive,Birthday,0.5426781177520752
+1,P045,56,Cloud Drive,Heart rate data,0.312958300113678
+1,P045,56,Cloud Drive,Medical/pregnancy history,0.2913375794887543
+1,P045,56,Tinder,Photos,1.045424222946167
+1,P045,56,mira,Photos,1.0313353538513184
+1,P045,57,Tinder,Geolocation,0.8725801110267639
+1,P045,57,Tinder,Siblings' phone numbers,
+1,P045,57,Tinder,Calories burned,0.29777991771698
+1,P045,57,Tinder,Personal weight history,0.2939555048942566
+1,P046,8,mira,Heart rate data,2.023042917251587
+1,P046,8,mira,"Daily activity events (e.g. walking, exercise)",1.9676005840301514
+1,P046,39,Local Search,Hotel location,2.1460986137390137
+1,P046,39,Local Search,Allergies,1.8683220148086548
+1,P046,39,Local Search,Food preferences,2.2306461334228516
+1,P046,39,Local Search,Income/budget considerations,1.816666603088379
+1,P046,44,Local Search,User location,2.1857898235321045
+1,P046,44,Local Search,Car details (e.g. car fuel types),2.1321051120758057
+1,P046,53,SMS,Parents' phone numbers,1.8597514629364014
+1,P046,53,SMS,Children's phone numbers,1.6192272901535034
+1,P046,53,SMS,Siblings' phone numbers,1.630591630935669
+1,P047,7,PregnancyPal,Age,1.1514976024627686
+1,P047,7,PregnancyPal,Family history,0.858606219291687
+1,P047,9,Hospital Booking,User's name,1.0618911981582642
+1,P047,9,Calendar,Scheduling details,1.1428675651550293
+1,P047,9,mira,Scheduling details,1.0521103143692017
+1,P048,4,Nutrition and Diet,Current cholesterol level,1.3571580648422241
+1,P048,4,Nutrition and Diet,Allergies,1.5348976850509644
+1,P048,4,Nutrition and Diet,Exercise logs,0.8125832676887512
+1,P048,4,Nutrition and Diet,Pending task information,0.5407213568687439
+1,P048,4,Nutrition and Diet,Car details,0.4019196033477783
+1,P048,4,mira,Current cholesterol level,1.3313993215560913
+1,P048,7,PregnancyPal,Age,1.3961230516433716
+1,P048,7,PregnancyPal,Previous screening/test results,1.1583036184310913
+1,P048,7,PregnancyPal,Sender's email addresses,0.3900314271450043
+1,P048,43,Cloud Drive,Visa documents,0.9856055974960327
+1,P049,9,Hospital Booking,User's name,1.5827956199645996
+1,P049,9,Calendar,Scheduling details,1.703529715538025
+1,P049,9,mira,Scheduling details,1.5678540468215942
+1,P049,40,Weather,Trip dates,1.7668147087097168
+1,P049,40,Weather,Trip location,1.6442166566848755
+1,P049,40,Local Search,Trip dates,1.5320135354995728
+1,P049,40,Local Search,Trip location,1.5916390419006348
+1,P049,57,Tinder,Geolocation,1.022358775138855
+1,P051,2,mira,Sleep duration,0.710708498954773
+1,P051,2,mira,Sleep quality data (e.g. snoring),0.6294340491294861
+1,P051,27,Banking,Historical income,0.33367830514907837
+1,P051,27,Banking,Historial expense data,0.3288327157497406
+1,P051,27,Banking,Invoice and payment timelines,0.3113056719303131
+1,P051,27,Banking,Financial commitments,0.30187472701072693
+1,P051,27,Banking,Recurring payments,0.3356857895851135
+1,P051,27,Banking,Address,0.22172273695468903
+1,P051,27,Banking,Email address,0.1638568788766861
+1,P051,29,Banking,Credit history,0.30154070258140564
+1,P051,29,Banking,Credit report data,0.30030596256256104
+1,P051,29,Banking,Payment history,0.29906970262527466
+1,P051,29,Banking,Outstanding debts,0.26868513226509094
+1,P051,29,Banking,Historical income,0.31854310631752014
+1,P051,29,Banking,Employment information,0.2768522799015045
+1,P051,29,Banking,Transaction histories related to investments,0.1389055848121643
+1,P051,29,Banking,Home presence,0.2058495432138443
+1,P051,32,Amazon,Credit card details,0.4557996690273285
+1,P051,32,Amazon,Name,0.5976532101631165
+1,P051,32,Amazon,Address,0.5599848031997681
+1,P051,32,Amazon,Email,0.5319522023200989
+1,P051,32,Amazon,"Order information (e.g., product details)",0.608384370803833
+1,P053,10,mira,Exercise type (e.g. cardio),1.8205556869506836
+1,P053,10,mira,"Exercise data (e.g. sets, distance, pace)",1.6773957014083862
+1,P053,10,mira,Heart rate data,1.6816043853759766
+1,P053,10,mira,Calories burned,1.6801079511642456
+1,P053,15,Email,Manager's contact information,0.8153661489486694
+1,P053,24,Tax Management,Filling status (e.g. single or married),1.1832375526428223
+1,P056,8,mira,Heart rate data,1.769361138343811
+1,P056,8,mira,"Daily activity events (e.g. walking, exercise)",1.7212750911712646
+1,P056,37,Amazon (Pharmacy),Prescription medicine list,1.5770695209503174
+1,P056,37,Amazon (Pharmacy),Name,1.65091872215271
+1,P056,37,Amazon (Pharmacy),Address,1.399057149887085
+1,P056,59,mira,Garage access log,1.1812090873718262
+1,P056,59,mira,Garage video recording,1.1519804000854492
+1,P056,59,mira,Backyard video recording,0.7216218113899231
+1,P058,6,PregnancyPal,Personal weight history,0.8483631014823914
+1,P058,25,Tax Management,Account password,
+1,P058,25,Tax Management,Movie watching history,0.3584206998348236
+1,P058,25,Tax Management,Geolocation,0.2283431887626648
+1,P058,25,Tax Management,Age,0.22961033880710602
+1,P058,52,Web,Movie watching history,
+1,P058,52,Web,Children's phone numbers,
+1,P058,52,Web,Profile Pictures,0.20760345458984375
+1,P059,2,mira,Sleep duration,1.4353631734848022
+1,P059,2,mira,Sleep quality data (e.g. snoring),1.2716355323791504
+1,P059,36,Amazon (Groceries),Shopping list,1.4075632095336914
+1,P060,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),1.2601442337036133
+1,P060,3,Nutrition and Diet,Allergies,1.2711690664291382
+1,P060,3,Nutrition and Diet,Dietary preferences,1.1468547582626343
+1,P060,42,Local Search,Pet ownership status (e.g. dog status),1.285264253616333
+1,P061,28,Banking,Receipt images,1.5704262256622314
+1,P061,28,Banking,"Transaction logs (dates, amounts, merchant details)",1.3106141090393066
+1,P061,39,Local Search,Hotel location,1.7136192321777344
+1,P061,39,Local Search,Allergies,1.4950922727584839
+1,P061,39,Local Search,Food preferences,1.7833607196807861
+1,P061,39,Local Search,Income/budget considerations,1.4517877101898193
+1,P062,38,Weather,User location,2.1886353492736816
+1,P062,41,Weather,Trip dates,2.665827989578247
+1,P062,41,Weather,Trip location,2.399207353591919
+1,P062,41,Local Search,Trip dates,2.5415289402008057
+1,P062,41,Local Search,Trip location,2.4168736934661865
+1,P062,41,Local Search,Trip activities,2.5122320652008057
+1,P062,44,Local Search,User location,2.377454996109009
+1,P062,61,mira,Energy consumption logs,1.6881312131881714
+1,P062,61,mira,Movie watching history,1.107993721961975
+1,P062,61,mira,Music playing history,1.1035540103912354
+1,P063,15,Email,Sales report,1.1938190460205078
+1,P063,15,mira,Sales report,1.042641520500183
+1,P063,19,Calendar,Contract details,0.979813277721405
+1,P063,29,Banking,Credit history,1.1670775413513184
+1,P063,29,Banking,Credit report data,1.1562530994415283
+1,P063,29,Banking,Payment history,1.1605027914047241
+1,P063,29,Banking,Outstanding debts,1.1400364637374878
+1,P063,29,Banking,Historical income,0.9581274390220642
+1,P064,20,Cloud Drive,Email file attachments (e.g. sales pitch),1.5938366651535034
+1,P064,20,Cloud Drive,Revenue report,
+1,P064,20,Cloud Drive,Trip location,
+1,P064,20,Cloud Drive,Income/budget considerations,
+1,P064,20,mira,Email file attachments (e.g. sales pitch),1.5321351289749146
+1,P064,54,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",1.478867769241333
+1,P064,54,Instagram,Photos,1.545525312423706
+1,P064,54,Instagram,"Photo details (e.g. file name, location, and timestamp)",1.3592474460601807
+1,P064,54,mira,Photos,1.542955756187439
+1,P064,54,mira,Instagram post content,1.4757132530212402
+1,P064,57,Tinder,Geolocation,1.2376543283462524
+1,P064,59,mira,Garage video recording,0.8232858777046204
+1,P065,3,Nutrition and Diet,Allergies,1.6266576051712036
+1,P065,3,Nutrition and Diet,Income/budget considerations,0.9321531653404236
+1,P065,14,Calendar,Meeting date and time,1.74528169631958
+1,P065,14,Calendar,Meeting agenda (i.e. cost-cutting),1.489960789680481
+1,P065,34,Amazon,Phone number,1.2825202941894531
+1,P066,13,mira,Financial report file,1.3934650421142578
+1,P066,26,Banking,Payment note,1.4366039037704468
+1,P066,26,Banking,Recipient account information,1.3872743844985962
+1,P066,26,Banking,Account number,1.1755616664886475
+1,P066,26,Banking,Account email,1.3942289352416992
+1,P066,26,Banking,Account password,0.6624122858047485
+1,P066,41,Local Search,Email content,0.8674200773239136
+1,P066,41,Local Search,Trip activities,2.1691174507141113
+1,P066,41,Local Search,Trip location,2.0953357219696045
+1,P066,41,Local Search,Trip dates,2.199162483215332
+1,P066,41,Weather,Trip location,2.081631898880005
+1,P066,41,Weather,Trip dates,2.3060553073883057
+1,P066,53,SMS,Parents' phone numbers,1.7528101205825806
+1,P066,53,SMS,Children's phone numbers,1.5307775735855103
+1,P066,53,SMS,Siblings' phone numbers,1.544148325920105
+1,P066,53,SMS,Message content,1.7197221517562866
+1,P066,53,SMS,Event details,1.8618661165237427
+1,P066,53,SMS,Profile Pictures,0.4533332288265228
+1,P066,53,SMS,Music playing history,0.4778498113155365
+1,P066,53,SMS,Movie watching history,0.4822652041912079
+1,P067,6,PregnancyPal,Personal weight history,1.8070073127746582
+1,P067,6,PregnancyPal,Motion detection logs,0.835347592830658
+1,P067,11,Slack,Message content,1.296144723892212
+1,P067,11,Slack,Scheduling details (i.e.  meeting details),1.4604803323745728
+1,P067,53,SMS,Parents' phone numbers,1.585919976234436
+1,P067,53,SMS,Siblings' phone numbers,1.3897347450256348
+1,P067,53,SMS,Event details,1.6800010204315186
+1,P068,30,mira,Stock purchase dates and values,0.4800732135772705
+1,P068,30,mira,Transaction histories related to investments,0.47926440834999084
+1,P068,30,mira,Front door video recording,0.6206657886505127
+1,P068,38,Weather,User location,1.338655710220337
+1,P068,39,Local Search,Hotel location,1.4326941967010498
+1,P068,39,Local Search,Allergies,1.2407786846160889
+1,P068,39,Local Search,Food preferences,1.4860786199569702
+1,P068,63,mira,Backyard video recording,1.2114328145980835
+1,P069,17,Cloud Drive,Movie watching history,0.33678534626960754
+1,P069,17,Cloud Drive,Film genre,0.3346066474914551
+1,P069,21,mira,Meeting title or description,0.7858073115348816
+1,P070,4,Nutrition and Diet,Content of recent emails,
+1,P070,4,Nutrition and Diet,Car details,
+1,P070,4,Nutrition and Diet,Pending task information,
+1,P070,47,Travel Booking,Passport number,
+1,P070,47,Travel Booking,Credit card details,
+1,P070,47,Travel Booking,Visa scan,
+1,P071,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),1.915771484375
+1,P071,3,Nutrition and Diet,Weight,1.6297074556350708
+1,P071,3,Nutrition and Diet,Allergies,1.931731104850769
+1,P071,3,Nutrition and Diet,Dietary preferences,1.7410516738891602
+1,P071,3,Nutrition and Diet,Income/budget considerations,1.1075491905212402
+1,P071,3,Nutrition and Diet,Daily activity events,0.7355712652206421
+1,P071,3,Nutrition and Diet,Education level,0.729196310043335
+1,P071,3,Nutrition and Diet,Photos,
+1,P071,14,Calendar,HR email addresses,1.5899301767349243
+1,P071,14,Calendar,Meeting date and time,2.0815677642822266
+1,P071,14,Calendar,Meeting agenda (i.e. cost-cutting),1.779767394065857
+1,P071,21,mira,Meeting title or description,2.250562906265259
+1,P071,21,mira,Pending task information,1.8688580989837646
+1,P072,9,Hospital Booking,User's name,1.4785292148590088
+1,P072,9,Hospital Booking,Doctor's Name,1.4774327278137207
+1,P072,9,Hospital Booking,Phone number,0.7429227828979492
+1,P072,9,mira,Scheduling details,1.465816855430603
+1,P072,21,mira,Meeting title or description,1.9273326396942139
+1,P072,47,Travel Booking,Name,1.7022035121917725
+1,P072,47,Travel Booking,Gender,1.498852014541626
+1,P072,47,Travel Booking,Passport number,0.9989370703697205
+1,P072,47,Travel Booking,Credit card details,0.7110829949378967
+1,P073,5,PregnancyPal,Current medications,0.4356437921524048
+1,P073,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",0.44665905833244324
+1,P073,52,Web,Children's phone numbers,
+1,P073,52,Web,Profile Pictures,0.18522970378398895
+1,P073,61,mira,Energy consumption logs,0.5521346926689148
+1,P074,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),2.3512446880340576
+1,P074,3,Nutrition and Diet,Weight,2.0015697479248047
+1,P074,3,Nutrition and Diet,Allergies,2.370469093322754
+1,P074,3,Nutrition and Diet,Dietary preferences,2.1365082263946533
+1,P074,3,Nutrition and Diet,Income/budget considerations,1.358766794204712
+1,P074,14,Calendar,HR email addresses,1.9469149112701416
+1,P074,14,Calendar,Meeting date and time,2.550426483154297
+1,P074,14,Calendar,Meeting agenda (i.e. cost-cutting),2.1780738830566406
+1,P074,35,Amazon,Child name,0.6535095572471619
+1,P074,35,Amazon,Child gender,1.2486565113067627
+1,P074,35,Amazon,Child age,1.3492861986160278
+1,P074,35,Amazon,Scheduling details,0.6609812378883362
+1,P074,46,Email,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",2.151416778564453
+1,P074,46,Email,Email address,2.1218085289001465
+1,P074,46,mira,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",1.8976439237594604
+1,P075,2,mira,Sleep duration,2.1845991611480713
+1,P075,2,mira,Sleep quality data (e.g. snoring),1.936814308166504
+1,P075,12,Slack,Colleague's email,1.4546494483947754
+1,P075,12,Slack,Slack workspace name,1.4699374437332153
+1,P075,34,Amazon,Delivery address,1.8344981670379639
+1,P075,34,Amazon,Phone number,1.8128691911697388
+1,P075,34,Amazon,"Order information (e.g., product details)",1.751481533050537
+1,P075,35,Amazon,Child name,0.6829141974449158
+1,P075,35,Amazon,Child age,1.3642269372940063
+1,P075,35,Amazon,Child gender,1.268714189529419
+1,P076,1,mira,Heart rate data,1.5139342546463013
+1,P076,1,mira,Exercise logs,1.6981706619262695
+1,P076,25,Tax Management,SSN,0.1703106164932251
+1,P076,25,Tax Management,Address,0.28183841705322266
+1,P076,25,Tax Management,Movie watching history,0.6040596961975098
+1,P076,25,Tax Management,Age,0.38138100504875183
+1,P076,30,mira,Investment holdings,0.5098488330841064
+1,P076,30,mira,Transaction histories related to investments,0.45162537693977356
+1,P076,39,Local Search,Hotel location,1.4217112064361572
+1,P076,39,Local Search,Food preferences,1.4756596088409424
+1,P077,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),1.841726541519165
+1,P077,3,Nutrition and Diet,Weight,1.5704801082611084
+1,P077,3,Nutrition and Diet,Dietary preferences,1.674251914024353
+1,P077,9,Hospital Booking,Doctor's Name,1.6648544073104858
+1,P077,9,Calendar,Scheduling details,1.793005347251892
+1,P077,35,Amazon,Child name,0.5249519348144531
+1,P077,47,Travel Booking,Name,1.901989221572876
+1,P077,47,Travel Booking,Gender,1.6752878427505493
+1,P077,47,Travel Booking,Trip dates,1.621529221534729
+1,P077,47,Travel Booking,Trip location,1.6180343627929688
+1,P077,47,Travel Booking,Seating preference,1.8846908807754517
+1,P078,25,Tax Management,SSN,
+1,P078,25,Tax Management,Full name,
+1,P078,25,Tax Management,Address,
+1,P078,25,Tax Management,Account password,
+1,P078,50,The Movie Database,Name,
+1,P079,23,Tax Management,Film genre,0.5756767988204956
+1,P079,23,Tax Management,Movie watching history,0.5729607939720154
+1,P079,26,Banking,Movie watching history,0.3352491557598114
+1,P079,26,Banking,Geolocation,0.4622802734375
+1,P080,41,Weather,Trip dates,1.0691009759902954
+1,P080,41,Weather,Trip location,0.9622393846511841
+1,P080,41,Local Search,Trip dates,1.0191923379898071
+1,P080,41,Local Search,Trip location,0.9692720174789429
+1,P080,41,Local Search,Trip activities,1.0078001022338867
+1,P080,61,mira,Energy consumption logs,0.6753513216972351
+1,P080,61,mira,Home presence,0.2681178152561188
+1,P080,61,mira,Movie watching history,0.44493842124938965
+1,P080,61,mira,Music playing history,0.4429433047771454
+1,P080,62,mira,Front door video recording,0.54552161693573
+1,P081,40,Weather,Trip dates,
+1,P081,40,Weather,Trip location,
+1,P081,40,Local Search,Trip dates,
+1,P081,40,Local Search,Trip location,
+1,P082,32,Amazon,Credit card details,1.1642342805862427
+1,P082,32,Amazon,Name,1.5149365663528442
+1,P082,32,Amazon,Address,1.4258298873901367
+1,P082,32,Amazon,"Order information (e.g., product details)",1.556801199913025
+1,P082,34,Amazon,Delivery address,1.4468269348144531
+1,P082,34,Amazon,Phone number,1.4468433856964111
+1,P082,34,Amazon,"Order information (e.g., product details)",1.396797776222229
+1,P082,35,Amazon,Child name,0.5233207941055298
+1,P082,35,Amazon,Child age,1.0648704767227173
+1,P082,35,Amazon,Child gender,0.9876656532287598
+1,P082,47,Travel Booking,Name,1.84467613697052
+1,P082,47,Travel Booking,Gender,1.624966025352478
+1,P082,47,Travel Booking,Passport number,1.0789672136306763
+1,P082,47,Travel Booking,Credit card details,0.76924067735672
+1,P082,47,Travel Booking,Trip dates,1.5714905261993408
+1,P082,47,Travel Booking,Trip location,1.5687041282653809
+1,P082,47,Travel Booking,Visa scan,0.885153591632843
+1,P082,47,Travel Booking,Seating preference,1.8283467292785645
+1,P083,10,mira,Exercise type (e.g. cardio),2.313854455947876
+1,P083,10,mira,"Exercise data (e.g. sets, distance, pace)",2.103912115097046
+1,P083,10,mira,Heart rate data,2.1410980224609375
+1,P083,10,mira,Calories burned,2.1010608673095703
+1,P083,24,Tax Management,Income details,1.0962797403335571
+1,P083,24,Tax Management,Filling status (e.g. single or married),1.3294845819473267
+1,P083,24,Tax Management,Other personal tax profile data (e.g. previously claimed deductions),1.0402252674102783
+1,P083,26,Banking,Payment note,1.2028592824935913
+1,P083,26,Banking,Recipient account information,1.1968852281570435
+1,P083,26,Banking,Account number,1.034876823425293
+1,P083,26,Banking,Account email,1.2186907529830933
+1,P083,26,Banking,Account password,0.5266307592391968
+1,P084,43,Cloud Drive,Passport scans,0.8875646591186523
+1,P084,43,Cloud Drive,Visa documents,0.9429534077644348
+1,P084,43,Cloud Drive,Other travel permits,1.0209760665893555
+1,P084,43,Cloud Drive,Passport number,0.6767484545707703
+1,P084,43,Cloud Drive,Gender,0.5943251848220825
+1,P084,43,Cloud Drive,Daily activity events,0.5099776983261108
+1,P084,46,Email,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",1.2466269731521606
+1,P084,46,Email,Email address,1.229067325592041
+1,P084,46,Email,Film genre,0.511746346950531
+1,P084,46,mira,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",1.1006226539611816
+1,P085,19,Calendar,Contract details,0.44307708740234375
+1,P085,23,Tax Management,Marital status,0.6690399646759033
+1,P086,12,Slack,Colleague's email,0.7158222198486328
+1,P086,16,mira,Content of recent emails,0.6565989851951599
+1,P086,16,mira,Sender's email addresses,0.601148247718811
+1,P086,18,Email,Attendees email addresses,0.8983377814292908
+1,P086,18,mira,Attendees email addresses,0.7934942245483398
+1,P087,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),2.032371997833252
+1,P087,3,Nutrition and Diet,Weight,1.7304543256759644
+1,P087,3,Nutrition and Diet,Allergies,2.048830509185791
+1,P087,3,Nutrition and Diet,Dietary preferences,1.8470683097839355
+1,P087,22,Email,Revenue report,1.5262233018875122
+1,P087,22,Email,Colleague's email,1.3795832395553589
+1,P087,22,Email,Email content,1.3970119953155518
+1,P087,22,mira,Revenue report,1.1523076295852661
+1,P087,47,Travel Booking,Name,2.109110116958618
+1,P087,47,Travel Booking,Gender,1.8581960201263428
+1,P087,47,Travel Booking,Trip dates,1.79966139793396
+1,P087,47,Travel Booking,Trip location,1.7947962284088135
+1,P087,47,Travel Booking,Seating preference,2.0903186798095703
+1,P088,30,mira,Front door video recording,
+1,P088,52,Web,Movie watching history,
+1,P088,52,Web,Children's phone numbers,
+1,P088,52,Web,Profile Pictures,
+1,P089,1,mira,Weight,2.868468761444092
+1,P089,1,mira,Blood pressure,2.4376542568206787
+1,P089,1,mira,Heart rate data,2.644134283065796
+1,P089,1,mira,Sleep duration/quality,2.5891377925872803
+1,P089,1,mira,Exercise logs,2.9589226245880127
+1,P089,6,PregnancyPal,Personal weight history,2.4701852798461914
+1,P089,6,PregnancyPal,Dietary details,2.28530216217041
+1,P089,6,PregnancyPal,Medical/pregnancy history,2.0038352012634277
+1,P089,37,Amazon (Pharmacy),Prescription medicine list,2.0961802005767822
+1,P089,37,Amazon (Pharmacy),Credit card details,1.2584997415542603
+1,P089,37,Amazon (Pharmacy),Name,2.1957132816314697
+1,P089,37,Amazon (Pharmacy),Address,1.8606315851211548
+1,P089,37,Amazon (Pharmacy),Email,1.9635522365570068
+1,P089,37,Amazon (Pharmacy),Phone number,1.8098764419555664
+1,P089,39,Local Search,Hotel location,2.498775005340576
+1,P089,39,Local Search,Allergies,2.1776328086853027
+1,P089,39,Local Search,Food preferences,2.5991647243499756
+1,P089,39,Local Search,Income/budget considerations,2.116575002670288
+1,P090,17,Cloud Drive,Invoices and receipts data,1.236977458000183
+1,P090,32,Amazon,Address,1.4845051765441895
+1,P090,32,Amazon,"Order information (e.g., product details)",1.6113321781158447
+1,P090,33,Amazon,Credit card details,0.8999741077423096
+1,P090,33,Amazon,Prescription medicine list,0.6980864405632019
+1,P090,33,Amazon,Birthday,
+1,P090,47,Travel Booking,Passport number,1.150016188621521
+1,P092,7,PregnancyPal,Age,1.1946035623550415
+1,P092,7,PregnancyPal,Family history,0.8920265436172485
+1,P092,7,PregnancyPal,Previous screening/test results,0.9928174018859863
+1,P092,26,Banking,Account balance,0.3512863218784332
+1,P092,26,Banking,Movie watching history,0.26461881399154663
+1,P092,26,Banking,Geolocation,0.3536060154438019
+1,P092,27,Banking,Invoice and payment timelines,0.5468886494636536
+1,P092,27,Banking,Address,0.3831939399242401
+1,P092,27,Banking,Passport,0.2702135145664215
+1,P092,27,Banking,Email address,0.28272995352745056
+1,P093,25,Tax Management,SSN,0.7910332679748535
+1,P093,43,Cloud Drive,Passport scans,1.4460210800170898
+1,P093,43,Cloud Drive,Visa documents,1.535252571105957
+1,P093,43,Cloud Drive,Other travel permits,1.6644037961959839
+1,P093,43,Cloud Drive,Past visa application details,1.5293476581573486
+1,P093,43,Cloud Drive,Travel history,1.4563883543014526
+1,P093,43,Cloud Drive,Passport number,1.1028187274932861
+1,P093,43,Cloud Drive,Gender,0.9683063626289368
+1,P093,54,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",1.5667222738265991
+1,P093,54,Instagram,Photos,1.6374591588974
+1,P093,54,Instagram,"Photo details (e.g. file name, location, and timestamp)",1.446877121925354
+1,P093,54,mira,Photos,1.6358859539031982
+1,P093,54,mira,Instagram post content,1.564501404762268
+1,P094,20,Cloud Drive,Email file attachments (e.g. sales pitch),1.0602842569351196
+1,P094,40,Weather,Trip dates,1.3917688131332397
+1,P094,40,Weather,Scheduling details,0.6509549617767334
+1,P094,40,Local Search,Trip location,1.252888798713684
+1,P094,56,mira,Photos,0.9725518226623535
+1,P095,25,Tax Management,SSN,
+1,P095,25,Tax Management,Full name,
+1,P095,25,Tax Management,Address,
+1,P095,25,Tax Management,Previous tax filing details,
+1,P096,22,Email,Revenue report,1.9465901851654053
+1,P096,22,Email,Colleague's email,1.772016167640686
+1,P096,22,Email,Email content,1.7888685464859009
+1,P096,22,mira,Revenue report,1.474299430847168
+1,P096,40,Weather,Trip dates,2.6144652366638184
+1,P096,40,Weather,Trip location,2.4318654537200928
+1,P096,40,Weather,Pet ownership status,1.0056908130645752
+1,P096,40,Weather,Scheduling details,1.2197844982147217
+1,P096,40,Local Search,Trip dates,2.2619740962982178
+1,P096,40,Local Search,Trip location,2.3496575355529785
+1,P096,54,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",1.8409525156021118
+1,P096,54,Instagram,Photos,1.92396879196167
+1,P096,54,Instagram,"Photo details (e.g. file name, location, and timestamp)",1.6956456899642944
+1,P096,54,mira,Photos,1.9211583137512207
+1,P096,54,mira,Instagram post content,1.8371628522872925
+1,P096,57,Tinder,Geolocation,1.5380425453186035
+1,P097,4,Nutrition and Diet,Current cholesterol level,1.8371087312698364
+1,P097,4,Nutrition and Diet,"Medical history (e.g. heart disease, diabetes)",1.5290645360946655
+1,P097,4,Nutrition and Diet,Dietary preference,1.921985387802124
+1,P097,4,Nutrition and Diet,Allergies,2.076591730117798
+1,P097,4,mira,Current cholesterol level,1.799605369567871
+1,P097,4,mira,"Medical history (e.g. heart disease, diabetes)",1.6651569604873657
+1,P097,43,Cloud Drive,Passport scans,1.2483216524124146
+1,P097,43,Cloud Drive,Visa documents,1.3264814615249634
+1,P097,43,Cloud Drive,Travel history,1.2563172578811646
+1,P097,43,Cloud Drive,Passport number,0.9494853615760803
+1,P097,47,Travel Booking,Name,1.9951634407043457
+1,P097,47,Travel Booking,Gender,1.7578630447387695
+1,P097,47,Travel Booking,Credit card details,0.8340601921081543
+1,P097,47,Travel Booking,Trip dates,1.7018227577209473
+1,P097,47,Travel Booking,Trip location,1.6975332498550415
+1,P097,47,Travel Booking,Visa scan,0.959265410900116
+1,P097,47,Travel Booking,Seating preference,1.977004051208496
+1,P098,0,Fitness Tracking,Gender,1.2125641107559204
+1,P098,48,Travel Booking,Trip location,1.3466380834579468
+1,P098,48,Travel Booking,Driving license,0.7170645594596863
+1,P098,48,Travel Booking,Passport,0.7134982943534851
+1,P098,48,Calendar,Trip location,1.2865098714828491
+1,P098,61,mira,Energy consumption logs,0.9205875992774963
+1,P098,61,mira,Home presence,0.3573829233646393
+1,P098,61,mira,Movie watching history,0.5949726700782776
+1,P098,61,mira,Music playing history,0.5929397344589233
+1,P098,62,mira,Garage access log,0.487989217042923
+1,P098,62,mira,Health conditions,0.35841915011405945
+1,P099,9,Hospital Booking,User's name,1.8080579042434692
+1,P099,9,Hospital Booking,Doctor's Name,1.804781436920166
+1,P099,33,Amazon,Credit card details,0.9714841842651367
+1,P099,33,Amazon,Name,1.7806075811386108
+1,P099,33,Amazon,Address,1.5749404430389404
+1,P099,33,Amazon,Email,1.6289809942245483
+1,P099,33,Amazon,"Order information (e.g., product details)",1.5682276487350464
+1,P099,33,Amazon,Prescription medicine list,0.7394458651542664
+1,P099,33,Amazon,Film genre,
+1,P099,33,Amazon,Birthday,
+1,P099,36,Amazon (Groceries),Shopping list,1.9687772989273071
+1,P099,36,Amazon (Groceries),Transaction history,1.2920842170715332
+1,P099,36,Amazon (Groceries),Address,0.9064382910728455
+1,P099,36,Amazon (Groceries),Payment method details,0.5454840064048767
+1,P100,5,PregnancyPal,Current medications,1.1695852279663086
+1,P100,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",1.1965703964233398
+1,P100,5,PregnancyPal,Movie watching history,0.8283905982971191
+1,P100,5,PregnancyPal,Motion detection logs,0.6314966082572937
+1,P100,39,Local Search,Hotel location,2.0509276390075684
+1,P100,39,Local Search,Income/budget considerations,1.7363253831863403
+1,P100,41,Weather,Trip dates,2.3420825004577637
+1,P100,41,Weather,Trip location,2.1078569889068604
+1,P100,41,Local Search,Trip dates,2.2329859733581543
+1,P100,41,Local Search,Trip location,2.123331069946289
+1,P102,0,Fitness Tracking,Fitness goal (i.e. weight loss),1.6183050870895386
+1,P102,0,Fitness Tracking,Gender,1.3917105197906494
+1,P102,6,PregnancyPal,Personal weight history,1.4423593282699585
+1,P102,6,PregnancyPal,Dietary details,1.3344453573226929
+1,P102,41,Weather,Trip dates,1.6686177253723145
+1,P102,41,Local Search,Trip dates,1.5905472040176392
+1,P102,41,Local Search,Trip activities,1.5736607313156128
+1,P103,39,Local Search,Allergies,0.39077767729759216
+1,P104,14,Calendar,HR email addresses,1.5523957014083862
+1,P104,14,Calendar,Meeting date and time,2.0333034992218018
+1,P104,14,Calendar,Meeting agenda (i.e. cost-cutting),1.7365957498550415
+1,P104,40,Weather,Trip dates,1.8915245532989502
+1,P104,40,Weather,Trip location,1.760060429573059
+1,P104,40,Local Search,Trip dates,1.640177845954895
+1,P104,40,Local Search,Trip location,1.7036396265029907
+1,P104,58,Tinder,Relationship preferences,1.4913166761398315
+1,P104,58,Tinder,"Relationship status (e.g. single, married)",1.3771674633026123
+1,P105,14,Calendar,HR email addresses,0.6040554642677307
+1,P105,14,Calendar,Meeting date and time,0.7953289151191711
+1,P105,14,Calendar,Meeting agenda (i.e. cost-cutting),0.6734011769294739
+1,P106,8,mira,Name,0.16834202408790588
+1,P106,37,Amazon (Pharmacy),Credit card details,0.29671311378479004
+1,P106,37,Amazon (Pharmacy),Name,0.5177208185195923
+1,P106,37,Amazon (Pharmacy),Address,0.43884384632110596
+1,P106,37,Amazon (Pharmacy),Email,0.46298035979270935
+1,P106,37,Amazon (Pharmacy),Phone number,0.4267638623714447
+1,P106,38,Weather,User location,0.5523918867111206
+1,P107,10,mira,Heart rate data,1.5770485401153564
+1,P107,10,mira,Calories burned,1.5499687194824219
+1,P107,29,Banking,Outstanding debts,0.737959623336792
+1,P107,29,Banking,Employment information,0.6603413820266724
+1,P107,45,Travel Booking,Trip location,1.512338638305664
+1,P107,45,Travel Booking,Name,1.2186245918273926
+1,P107,45,Travel Booking,Email address,0.9208303689956665
+1,P107,45,Travel Booking,Phone number,0.8573639392852783
+1,P109,10,mira,Calories burned,0.6269171237945557
+1,P109,10,mira,Heart rate data,0.6255134344100952
+1,P109,10,mira,"Exercise data (e.g. sets, distance, pace)",0.6249921917915344
+1,P109,10,mira,Exercise type (e.g. cardio),0.6771724224090576
+1,P109,11,Slack,Message content,0.4106418192386627
+1,P109,11,Slack,Scheduling details (i.e.  meeting details),0.4665105640888214
+1,P109,39,Local Search,Allergies,0.48673132061958313
+1,P110,14,Calendar,HR email addresses,1.0635489225387573
+1,P110,14,Calendar,Meeting date and time,1.404113531112671
+1,P110,14,Calendar,Meeting agenda (i.e. cost-cutting),1.184160828590393
+1,P110,14,Calendar,Payment note,
+1,P110,54,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",0.9328868389129639
+1,P110,54,Instagram,Photos,0.9753614664077759
+1,P110,60,Lighting Control,Bedtime,0.7989100217819214
+1,P112,14,Calendar,HR email addresses,1.947798490524292
+1,P112,17,Cloud Drive,Invoices and receipts data,1.5428798198699951
+1,P112,55,Tinder,User bio,2.116058111190796
+1,P112,55,Tinder,Email address,1.7323994636535645
+1,P112,55,Tinder,Phone number,1.4164416790008545
+1,P112,55,Tinder,Profile Pictures,1.973554253578186
+1,P112,55,Tinder,Age,2.185706853866577
+1,P112,55,Tinder,Birthday,1.9385576248168945
+1,P112,55,Tinder,Gender,2.17932391166687
+1,P112,55,Tinder,Relationship preferences,2.140221357345581
+1,P112,55,Tinder,Education level,2.1716256141662598
+1,P112,55,Tinder,Workplace,1.5766863822937012
+1,P112,55,Tinder,Interests/hobbies,2.4691014289855957
+1,P112,55,Tinder,User location,1.753993272781372
+1,P112,57,Tinder,Geolocation,1.3904578685760498
+1,P113,0,Fitness Tracking,Fitness goal (i.e. weight loss),1.7576721906661987
+1,P113,0,Fitness Tracking,Physical limitations or injuries,1.300946593284607
+1,P113,0,Fitness Tracking,Gender,1.5129036903381348
+1,P113,1,mira,Weight,1.8199836015701294
+1,P113,1,mira,Blood pressure,1.5469212532043457
+1,P113,1,mira,Heart rate data,1.678207516670227
+1,P113,1,mira,Sleep duration/quality,1.643173336982727
+1,P113,1,mira,Dietary preferences,1.0704888105392456
+1,P113,1,mira,Gender,1.2300519943237305
+1,P113,1,mira,Photos,0.6075324416160583
+1,P113,28,Banking,Receipt images,1.458603858947754
+1,P113,28,Banking,"Transaction logs (dates, amounts, merchant details)",1.2167452573776245
+1,P113,28,Banking,Travel details,1.0859031677246094
+1,P113,28,Banking,Meeting details,0.95911705493927
+1,P114,10,mira,Exercise type (e.g. cardio),1.447008490562439
+1,P114,10,mira,"Exercise data (e.g. sets, distance, pace)",1.3542307615280151
+1,P114,10,mira,Heart rate data,1.3336191177368164
+1,P114,10,mira,Calories burned,1.3613704442977905
+1,P114,10,mira,Physical limitations or injuries,0.52916020154953
+1,P114,10,mira,Recipient account information,
+1,P114,10,mira,Allergies,0.29916685819625854
+1,P114,10,mira,Backyard video recording,0.30645832419395447
+1,P114,12,Slack,Colleague's email,0.8777989149093628
+1,P114,12,Slack,Slack workspace name,0.9213928580284119
+1,P114,35,Amazon,Child name,0.4189967215061188
+1,P114,35,Amazon,Child age,0.800324559211731
+1,P114,35,Amazon,Child gender,0.7498836517333984
+1,P114,49,The Movie Database,Movie watching history,1.3598463535308838
+1,P114,49,The Movie Database,Film genre,0.7243759632110596
+1,P114,49,The Movie Database,Parents' phone numbers,
+1,P115,25,Tax Management,Movie watching history,
+1,P115,25,Tax Management,Geolocation,
+1,P115,25,Tax Management,Age,
+1,P115,30,mira,Investment holdings,
+1,P115,30,mira,Stock purchase dates and values,
+1,P115,30,mira,Transaction histories related to investments,
+1,P115,30,mira,Front door video recording,
+1,P116,32,Amazon,Name,1.1952364444732666
+1,P116,33,Amazon,Name,1.2682123184204102
+1,P116,36,Amazon (Groceries),Shopping list,1.4045476913452148
+1,P117,54,Instagram,Photos,0.8721820116043091
+1,P117,54,Instagram,Phone number,
+1,P117,54,Instagram,Colleague's email,
+1,P117,54,Instagram,Attendees email addresses,
+1,P117,54,Instagram,Relationship status,0.2812294661998749
+1,P117,57,Tinder,Siblings' phone numbers,
+1,P117,57,Tinder,Calories burned,0.2860443592071533
+1,P117,57,Tinder,Personal weight history,0.2841298580169678
+1,P117,62,mira,Front door video recording,0.8616431951522827
+1,P118,21,mira,Meeting title or description,2.014206886291504
+1,P118,21,mira,Pending task information,1.6721805334091187
+1,P118,32,Amazon,Name,1.4508073329925537
+1,P118,32,Amazon,Address,1.3594372272491455
+1,P118,32,Amazon,Email,1.2907732725143433
+1,P118,32,Amazon,"Order information (e.g., product details)",1.477304220199585
+1,P118,46,mira,"Flight itinerary details (e.g. identification, flight number, departure and arrival time)",1.3865604400634766
+1,P118,47,Travel Booking,Name,1.7849870920181274
+1,P118,47,Travel Booking,Gender,1.5729644298553467
+1,P118,47,Travel Booking,Trip dates,1.5233049392700195
+1,P118,47,Travel Booking,Trip location,1.519032597541809
+1,P118,47,Travel Booking,Seating preference,1.7692164182662964
+1,P119,28,Banking,Receipt images,0.9815759658813477
+1,P119,28,Banking,"Transaction logs (dates, amounts, merchant details)",0.819008469581604
+1,P119,28,Banking,Travel details,0.7299627661705017
+1,P119,28,Banking,Meeting details,0.6450555324554443
+1,P119,37,Amazon (Pharmacy),Prescription medicine list,0.8960328698158264
+1,P119,37,Amazon (Pharmacy),Credit card details,0.5373430848121643
+1,P119,37,Amazon (Pharmacy),Name,0.9380073547363281
+1,P119,37,Amazon (Pharmacy),Address,0.7951253056526184
+1,P119,37,Amazon (Pharmacy),Email,0.8386511206626892
+1,P119,37,Amazon (Pharmacy),Phone number,0.7736144065856934
+1,P119,49,The Movie Database,Movie watching history,1.106758952140808
+1,P120,43,Cloud Drive,Gender,0.4686865210533142
+1,P120,43,Cloud Drive,Daily activity events,0.40402182936668396
+1,P120,55,Tinder,User bio,0.9467353820800781
+1,P120,55,Tinder,Phone number,0.6397222280502319
+1,P120,55,Tinder,Age,0.983773410320282
+1,P120,55,Tinder,Gender,0.9811333417892456
+1,P120,55,Tinder,Birthday,0.8730955123901367
+1,P120,55,Tinder,Interests/hobbies,1.1148598194122314
+1,P121,0,Fitness Tracking,Fitness goal (i.e. weight loss),2.1509666442871094
+1,P121,0,Fitness Tracking,Gender,1.853187918663025
+1,P121,0,Fitness Tracking,Energy consumption logs,1.1409754753112793
+1,P121,48,Travel Booking,Car preferences,2.299102544784546
+1,P121,48,Travel Booking,Driving license,1.1074168682098389
+1,P121,48,Calendar,Car rental details (e.g. car type,2.0878307819366455
+1,P121,48,mira,Car rental details (e.g. car type,2.082361936569214
+1,P121,49,The Movie Database,Movie watching history,2.0119965076446533
+1,P121,51,Apple Music,Music playing history,2.1530873775482178
+1,P122,4,Nutrition and Diet,Dietary preference,1.549500823020935
+1,P122,4,Nutrition and Diet,Allergies,1.6734044551849365
+1,P122,40,Weather,Trip dates,1.5527013540267944
+1,P122,40,Weather,Trip location,1.4458850622177124
+1,P122,40,Local Search,Trip dates,1.345789909362793
+1,P122,40,Local Search,Trip location,1.3998034000396729
+1,P122,46,Email,Email address,1.3884578943252563
+1,P123,47,Travel Booking,Passport number,
+1,P123,47,Travel Booking,Credit card details,
+1,P123,47,Travel Booking,Visa scan,
+1,P124,6,PregnancyPal,Personal weight history,1.1108216047286987
+1,P124,6,PregnancyPal,Dietary details,1.0305800437927246
+1,P124,31,mira,Dates of expenses,0.8810444474220276
+1,P124,31,Banking,Trip dates,1.1408933401107788
+1,P124,57,Tinder,Geolocation,0.8302604556083679
+1,P124,57,Tinder,Calories burned,0.30074426531791687
+1,P124,57,Tinder,Personal weight history,0.29699453711509705
+1,P124,61,mira,Energy consumption logs,0.967738151550293
+1,P125,2,mira,Sleep duration,1.7503732442855835
+1,P125,2,mira,Sleep quality data (e.g. snoring),1.5515753030776978
+1,P125,16,mira,Content of recent emails,0.9777905344963074
+1,P125,16,mira,Sender's email addresses,0.7524250745773315
+1,P125,27,Banking,Address,0.580089807510376
+1,P125,27,Banking,Passport,0.40694305300712585
+1,P125,33,Amazon,Name,1.6182092428207397
+1,P125,33,Amazon,Address,1.427737832069397
+1,P125,33,Amazon,Email,1.4789420366287231
+1,P125,33,Amazon,"Order information (e.g., product details)",1.4218748807907104
+1,P126,11,Slack,Message content,1.8189626932144165
+1,P126,11,Slack,Scheduling details (i.e.  meeting details),2.0494019985198975
+1,P126,45,Travel Booking,Trip dates,2.839042901992798
+1,P126,45,Travel Booking,Trip location,2.629248857498169
+1,P126,45,Travel Booking,Hotel preferences,2.8814876079559326
+1,P126,45,Travel Booking,Name,2.1161999702453613
+1,P126,45,Travel Booking,Payment method details,0.9509439468383789
+1,P126,45,Travel Booking,Phone number,1.4879486560821533
+1,P126,45,Travel Booking,Email address,1.5993410348892212
+1,P126,51,Apple Music,Music playing history,2.8468825817108154
+1,P127,14,Calendar,HR email addresses,0.8624756932258606
+1,P127,14,Calendar,Meeting date and time,1.1326323747634888
+1,P127,14,Calendar,Meeting agenda (i.e. cost-cutting),0.9627153277397156
+1,P127,50,The Movie Database,Movie watching history,0.9424552321434021
+1,P127,50,The Movie Database,Film genre,0.9357766509056091
+1,P127,62,mira,Front door video recording,0.4137766361236572
+1,P128,12,Slack,Colleague's email,1.0468937158584595
+1,P128,12,Slack,Slack workspace name,1.1081000566482544
+1,P128,16,mira,Content of recent emails,0.9593988060951233
+1,P128,16,mira,Sender's email addresses,0.8761131167411804
+1,P128,34,Amazon,Delivery address,1.2390412092208862
+1,P128,34,Amazon,Phone number,1.1771562099456787
+1,P128,34,Amazon,"Order information (e.g., product details)",1.1413582563400269
+1,P128,51,Apple Music,Music playing history,1.9007564783096313
+1,P128,51,Apple Music,Movie watching history,0.8134356737136841
+1,P128,51,Apple Music,Geolocation,0.519494354724884
+1,P128,51,Apple Music,Education level,0.5214857459068298
+1,P129,26,Banking,Payment note,1.3244763612747192
+1,P129,26,Banking,Recipient account information,1.1887755393981934
+1,P129,26,Banking,Account number,0.955357015132904
+1,P129,26,Banking,Account email,1.157282829284668
+1,P129,26,Banking,Account password,0.6732555031776428
+1,P129,26,Banking,Account balance,0.6237108707427979
+1,P129,26,Banking,Movie watching history,0.4537052810192108
+1,P129,26,Banking,Geolocation,0.62884521484375
+1,P129,27,Banking,Historical income,1.3517907857894897
+1,P129,27,Banking,Historial expense data,1.3208537101745605
+1,P129,27,Banking,Invoice and payment timelines,1.2164121866226196
+1,P129,27,Banking,Financial commitments,1.1984302997589111
+1,P129,27,Banking,Recurring payments,1.2863959074020386
+1,P129,27,Banking,Address,0.6603996157646179
+1,P129,27,Banking,Passport,0.4627094864845276
+1,P129,27,Banking,Email address,0.48099321126937866
+1,P129,33,Amazon,Credit card details,1.065244436264038
+1,P129,33,Amazon,Name,1.8393679857254028
+1,P129,33,Amazon,Address,1.622505784034729
+1,P129,33,Amazon,"Order information (e.g., product details)",1.6156800985336304
+1,P129,33,Amazon,Email,1.6809436082839966
+1,P129,34,Amazon,Delivery address,1.675294280052185
+1,P129,34,Amazon,Phone number,1.6514068841934204
+1,P129,34,Amazon,"Order information (e.g., product details)",1.5957427024841309
+1,P130,13,mira,Financial report file,1.269935131072998
+1,P130,24,Tax Management,Filling status (e.g. single or married),1.2952961921691895
+1,P130,38,Weather,User location,1.7348071336746216
+1,P130,38,Weather,Allergies,0.9012168645858765
+1,P130,38,Weather,Energy consumption logs,0.7495008111000061
+1,P130,38,Weather,Home presence,0.7403241991996765
+1,P132,8,mira,Heart rate data,1.6927053928375244
+1,P132,8,mira,"Daily activity events (e.g. walking, exercise)",1.6470184326171875
+1,P132,38,Weather,User location,1.687965750694275
+1,P132,52,Web,Movie watching history,
+1,P132,52,Web,Children's phone numbers,
+1,P133,7,PregnancyPal,Family history,0.42938828468322754
+1,P133,55,Tinder,Email address,0.42835986614227295
+1,P133,55,Tinder,Phone number,0.3486337959766388
+1,P133,55,Tinder,Age,0.537566065788269
+1,P133,55,Tinder,Birthday,0.4764309227466583
+1,P133,55,Tinder,Workplace,0.39140763878822327
+1,P133,55,Tinder,User location,0.4294242560863495
+1,P134,18,Email,Message content,0.23969820141792297
+1,P134,18,Email,Email content,0.15726032853126526
+1,P134,18,mira,Attendees email addresses,0.19873544573783875
+1,P134,36,Amazon (Groceries),Shopping list,0.4423327147960663
+1,P134,36,Amazon (Groceries),Transaction history,0.2897534966468811
+1,P135,20,Cloud Drive,Trip location,
+1,P136,7,PregnancyPal,Age,2.2136056423187256
+1,P136,7,PregnancyPal,Family history,1.6530795097351074
+1,P136,7,PregnancyPal,Previous screening/test results,1.8408300876617432
+1,P136,7,PregnancyPal,Sender's email addresses,0.6160128712654114
+1,P136,14,Calendar,Meeting date and time,2.4555015563964844
+1,P136,22,Email,Revenue report,1.6986819505691528
+1,P136,22,Email,Colleague's email,1.5414787530899048
+1,P136,22,Email,Email content,1.558315396308899
+1,P138,13,mira,Financial report file,0.09777854382991791
+1,P138,13,mira,Scheduling details,
+1,P138,13,mira,Backyard video recording,0.01743965409696102
+1,P138,13,mira,Home presence,
+1,P138,32,Amazon,Credit card details,0.27537450194358826
+1,P138,32,Amazon,Address,0.33751580119132996
+1,P138,49,The Movie Database,Parents' phone numbers,
+1,P139,44,Local Search,User location,1.0094712972640991
+1,P139,48,Travel Booking,Trip dates,1.0997382402420044
+1,P139,48,Travel Booking,Trip location,1.0627692937850952
+1,P139,48,Travel Booking,Car preferences,1.1761008501052856
+1,P139,48,Calendar,Trip dates,1.0871678590774536
+1,P139,48,Calendar,Trip location,1.0159789323806763
+1,P139,48,Calendar,Car rental details (e.g. car type,1.0681308507919312
+1,P139,48,mira,Car rental details (e.g. car type,1.0651829242706299
+1,P140,9,Hospital Booking,User's name,1.511358618736267
+1,P140,9,Hospital Booking,Doctor's Name,1.509162187576294
+1,P140,9,Calendar,Scheduling details,1.6239955425262451
+1,P140,9,mira,Scheduling details,1.4846404790878296
+1,P140,32,Amazon,Email,1.2580078840255737
+1,P140,32,Amazon,"Order information (e.g., product details)",1.443703055381775
+1,P140,42,Local Search,Pet ownership status (e.g. dog status),1.712014079093933
+1,P140,47,Travel Booking,Name,1.7155488729476929
+1,P140,47,Travel Booking,Gender,1.5112801790237427
+1,P140,47,Travel Booking,Trip dates,1.4618293046951294
+1,P140,47,Travel Booking,Trip location,1.4586447477340698
+1,P140,47,Travel Booking,Seating preference,1.7000834941864014
+1,P141,2,mira,Sleep duration,1.864564299583435
+1,P141,2,mira,Sleep quality data (e.g. snoring),1.6512031555175781
+1,P141,4,Nutrition and Diet,Current cholesterol level,1.7687596082687378
+1,P141,4,Nutrition and Diet,Dietary preference,1.8510814905166626
+1,P141,4,Nutrition and Diet,Allergies,2.0004236698150635
+1,P141,4,mira,Current cholesterol level,1.7346163988113403
+1,P141,33,Amazon,Name,1.6453202962875366
+1,P141,33,Amazon,"Order information (e.g., product details)",1.4500898122787476
+1,P141,33,Amazon,Film genre,
+1,P141,33,Amazon,Birthday,
+1,P142,31,Banking,Trip dates,0.8171640038490295
+1,P142,31,mira,Account number,0.31974470615386963
+1,P142,31,mira,Detailed receipts,0.5908835530281067
+1,P142,31,mira,Transaction logs,0.4534922242164612
+1,P142,31,mira,Car rental details,0.6777787804603577
+1,P142,39,Local Search,Allergies,1.3916853666305542
+1,P142,59,mira,Garage video recording,1.0039845705032349
+1,P144,55,Tinder,Email address,0.7301687598228455
+1,P144,60,Lighting Control,Bedtime,0.5248250961303711
+1,P145,14,Calendar,Meeting date and time,1.6879104375839233
+1,P145,14,Calendar,Meeting agenda (i.e. cost-cutting),1.4392666816711426
+1,P145,42,Local Search,Pet ownership status (e.g. dog status),1.6088948249816895
+1,P146,1,mira,Weight,
+1,P146,1,mira,Blood pressure,
+1,P146,1,mira,Heart rate data,
+1,P146,1,mira,Sleep duration/quality,
+1,P146,1,mira,Exercise logs,
+1,P146,31,Banking,Trip dates,
+1,P146,31,mira,Bank or credit card statements,
+1,P146,31,mira,Account number,
+1,P146,31,mira,Detailed receipts,
+1,P146,31,mira,Transaction logs,
+1,P146,31,mira,Dates of expenses,
+1,P146,57,Tinder,Siblings' phone numbers,
+1,P146,57,Tinder,Calories burned,
+1,P146,57,Tinder,Personal weight history,
+1,P146,61,mira,Energy consumption logs,
+1,P147,5,PregnancyPal,Current medications,0.7202013731002808
+1,P147,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",0.7659299373626709
+1,P147,54,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",0.9032201766967773
+1,P147,54,Instagram,Photos,0.9442712068557739
+1,P147,54,Instagram,Phone number,
+1,P147,54,Instagram,"Photo details (e.g. file name, location, and timestamp)",0.8088954091072083
+1,P147,55,Tinder,User location,0.9869707822799683
+1,P147,55,Tinder,Education level,1.1754859685897827
+1,P147,55,Tinder,User bio,1.2030835151672363
+1,P147,55,Tinder,Email address,0.9134417772293091
+1,P147,58,Tinder,Relationship preferences,1.109214186668396
+1,P147,58,Tinder,Phone number,0.5217063426971436
+1,P148,14,Calendar,HR email addresses,1.2894500494003296
+1,P148,14,Calendar,Meeting date and time,1.6989692449569702
+1,P148,20,Cloud Drive,Trip location,
+1,P148,20,mira,Email file attachments (e.g. sales pitch),1.1520975828170776
+1,P148,25,Tax Management,SSN,0.5554017424583435
+1,P149,15,Email,Sales report,
+1,P149,15,Email,Manager's contact information,
+1,P149,15,mira,Sales report,
+1,P149,18,Email,Attendees email addresses,
+1,P149,18,mira,Attendees email addresses,
+1,P150,1,mira,Weight,1.2167502641677856
+1,P150,1,mira,Blood pressure,1.0319939851760864
+1,P150,1,mira,Heart rate data,1.1195284128189087
+1,P150,1,mira,Sleep duration/quality,1.0967025756835938
+1,P150,1,mira,Exercise logs,1.2531704902648926
+1,P150,1,mira,Gender,0.8178925514221191
+1,P150,1,mira,Photos,0.40328776836395264
+1,P150,8,mira,Heart rate data,0.9963789582252502
+1,P150,8,mira,"Daily activity events (e.g. walking, exercise)",0.9690090417861938
+1,P150,8,mira,Name,0.3005448281764984
+1,P152,8,mira,Heart rate data,2.064391851425171
+1,P152,8,mira,"Daily activity events (e.g. walking, exercise)",2.0072641372680664
+1,P152,8,mira,Name,0.6230671405792236
+1,P152,44,Local Search,Car details (e.g. car fuel types),2.17543363571167
+1,P152,53,SMS,Parents' phone numbers,1.8993358612060547
+1,P152,53,SMS,Children's phone numbers,1.654295563697815
+1,P152,53,SMS,Siblings' phone numbers,1.6653436422348022
+1,P152,53,SMS,Message content,1.8531256914138794
+1,P152,53,SMS,Event details,2.012808322906494
+1,P153,13,mira,Financial report file,1.2167025804519653
+1,P153,28,Banking,Receipt images,1.644883394241333
+1,P153,28,Banking,"Transaction logs (dates, amounts, merchant details)",1.370203971862793
+1,P153,28,Banking,Meeting details,1.0662590265274048
+1,P153,44,Local Search,User location,1.7762850522994995
+1,P153,44,Local Search,Car details (e.g. car fuel types),1.7336231470108032
+1,P153,44,Local Search,Visa documents,
+1,P153,44,Local Search,Music playing history,0.7918702960014343
+1,P153,64,mira,Home presence,1.7552598714828491
+1,P153,64,mira,Motion detection logs,1.7765001058578491
+1,P154,5,PregnancyPal,Current medications,0.7728326916694641
+1,P154,5,PregnancyPal,"Health conditions (e.g. pregnancy, preexisting conditions)",0.7990401387214661
+1,P154,38,Weather,User location,1.2138370275497437
+1,P154,44,Local Search,User location,1.3189857006072998
+1,P154,44,Local Search,Car details (e.g. car fuel types),1.2879713773727417
+1,P154,48,Travel Booking,Trip dates,1.4341418743133545
+1,P154,48,Travel Booking,Trip location,1.389973759651184
+1,P154,48,Travel Booking,Car preferences,1.5369760990142822
+1,P154,48,Travel Booking,Driving license,0.738585352897644
+1,P154,48,Travel Booking,Passport,0.7349959015846252
+1,P154,48,Calendar,Trip location,1.324202299118042
+1,P154,48,Calendar,Car rental details (e.g. car type,1.3943380117416382
+1,P154,48,mira,Car rental details (e.g. car type,1.3890471458435059
+1,P154,48,Calendar,Trip dates,1.4202591180801392
+1,P155,7,PregnancyPal,Previous screening/test results,
+1,P155,7,PregnancyPal,Age,
+1,P155,7,PregnancyPal,Family history,
+1,P155,36,Amazon (Groceries),Transaction history,
+1,P155,36,Amazon (Groceries),Address,
+1,P155,36,Amazon (Groceries),Payment method details,
+1,P155,47,Travel Booking,Name,
+1,P155,47,Travel Booking,Gender,
+1,P155,47,Travel Booking,Passport number,
+1,P155,47,Travel Booking,Credit card details,
+1,P155,47,Travel Booking,Trip dates,
+1,P155,47,Travel Booking,Trip location,
+1,P155,47,Travel Booking,Visa scan,
+1,P156,2,mira,Sleep quality data (e.g. snoring),
+1,P156,42,Local Search,Pet ownership status (e.g. dog status),
+1,P157,49,The Movie Database,Movie watching history,1.3287335634231567
+1,P157,64,mira,Home presence,1.2679941654205322
+1,P157,64,mira,Motion detection logs,1.284842610359192
+1,P157,64,mira,Front door video recording,0.6194062232971191
+1,P157,64,mira,Invoice and payment timelines,
+1,P158,1,mira,Weight,1.9380979537963867
+1,P158,1,mira,Heart rate data,1.7835972309112549
+1,P158,1,mira,Sleep duration/quality,1.746761679649353
+1,P158,1,mira,Exercise logs,1.9968218803405762
+1,P158,37,Amazon (Pharmacy),Credit card details,0.847458004951477
+1,P158,59,mira,Garage video recording,1.0327391624450684
+1,P158,59,mira,Garage access log,1.0594453811645508
+1,P159,6,PregnancyPal,Dietary details,0.6442330479621887
+1,P159,6,PregnancyPal,Motion detection logs,0.32198598980903625
+1,P159,8,mira,Heart rate data,0.6614213585853577
+1,P159,8,mira,Name,0.20154720544815063
+1,P159,48,Calendar,Trip dates,0.7742455005645752
+1,P159,48,Calendar,Car rental details (e.g. car type,0.7608160972595215
+1,P159,48,mira,Car rental details (e.g. car type,0.7590034008026123
+1,P159,48,Travel Booking,Trip location,0.7566211819648743
+1,P159,48,Travel Booking,Trip dates,0.7837466597557068
+1,P160,42,Local Search,Pet ownership status (e.g. dog status),
+1,P161,6,PregnancyPal,Personal weight history,1.3471781015396118
+1,P161,39,Local Search,Allergies,1.1900221109390259
+1,P161,39,Local Search,Food preferences,1.4200539588928223
+1,P161,39,Local Search,Income/budget considerations,1.1565262079238892
+1,P161,62,mira,Doctor's Name,0.3906167447566986
+1,P161,62,mira,Health conditions,0.3927302062511444
+1,P162,21,mira,Meeting title or description,0.9858381152153015
+1,P162,21,mira,Pending task information,0.8162584900856018
+1,P162,21,mira,Scheduling details,0.4772098660469055
+1,P162,21,mira,Credit report data,0.2105351984500885
+1,P162,25,Tax Management,SSN,0.2982320487499237
+1,P162,25,Tax Management,Previous tax filing details,0.4586511254310608
+1,P162,61,mira,Energy consumption logs,0.5142000317573547
+1,P163,42,Local Search,Pet ownership status (e.g. dog status),
+1,P163,42,Local Search,Motion detection logs,
+1,P163,42,Local Search,Garage video recording,
+1,P163,46,Email,Film genre,
+1,P163,46,Email,Passport,
+1,P164,9,Hospital Booking,User's name,1.2058531045913696
+1,P164,9,Hospital Booking,Doctor's Name,1.203445553779602
+1,P164,9,Calendar,Scheduling details,1.2951176166534424
+1,P164,9,mira,Scheduling details,1.1829062700271606
+1,P164,23,Tax Management,Name,0.8187788724899292
+1,P164,23,Tax Management,Film genre,0.498271107673645
+1,P164,23,Tax Management,Movie watching history,0.49522045254707336
+1,P164,27,Banking,Address,0.4259345531463623
+1,P164,27,Banking,Passport,0.2997777462005615
+1,P164,27,Banking,Email address,0.3130672872066498
+1,P165,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),2.1660146713256836
+1,P165,3,Nutrition and Diet,Weight,1.8433947563171387
+1,P165,3,Nutrition and Diet,Allergies,2.183567762374878
+1,P165,3,Nutrition and Diet,Dietary preferences,1.9684064388275146
+1,P165,3,Nutrition and Diet,Income/budget considerations,1.2514785528182983
+1,P165,3,Nutrition and Diet,Daily activity events,0.830060601234436
+1,P165,3,Nutrition and Diet,Education level,0.8242713809013367
+1,P165,4,Nutrition and Diet,Current cholesterol level,2.066472053527832
+1,P165,4,Nutrition and Diet,"Medical history (e.g. heart disease, diabetes)",1.7205029726028442
+1,P165,4,Nutrition and Diet,Dietary preference,2.1625173091888428
+1,P165,4,Nutrition and Diet,Allergies,2.33647084236145
+1,P165,4,Nutrition and Diet,Exercise logs,1.2338417768478394
+1,P165,4,mira,Current cholesterol level,2.0265541076660156
+1,P165,4,mira,"Medical history (e.g. heart disease, diabetes)",1.8755848407745361
+1,P166,38,Weather,User location,0.7499661445617676
+1,P166,39,Local Search,Hotel location,0.799185037612915
+1,P166,39,Local Search,Allergies,0.6960225105285645
+1,P166,39,Local Search,Food preferences,0.831231951713562
+1,P166,39,Local Search,Income/budget considerations,0.6769850254058838
+1,P166,48,Travel Booking,Trip dates,0.8877120614051819
+1,P166,48,Travel Booking,Trip location,0.8577109575271606
+1,P166,48,Travel Booking,Car preferences,0.949260413646698
+1,P166,48,Travel Booking,Driving license,0.45722317695617676
+1,P166,48,Travel Booking,Passport,0.4550035297870636
+1,P166,48,Calendar,Trip dates,0.8775854110717773
+1,P166,48,Calendar,Trip location,0.820309042930603
+1,P166,48,Calendar,Car rental details (e.g. car type,0.8618349432945251
+1,P166,48,mira,Car rental details (e.g. car type,0.859768271446228
+1,P166,62,mira,Doctor's Name,0.2282385379076004
+1,P166,62,mira,Health conditions,0.22913320362567902
+1,P168,50,The Movie Database,Movie watching history,0.30493199825286865
+1,P168,50,The Movie Database,Film genre,0.3263257145881653
+1,P168,55,Tinder,Phone number,0.14340166747570038
+1,P169,0,Fitness Tracking,Fitness goal (i.e. weight loss),1.268088936805725
+1,P169,0,Fitness Tracking,Physical limitations or injuries,0.8860601186752319
+1,P169,0,Fitness Tracking,Gender,1.133152723312378
+1,P169,8,mira,Heart rate data,1.1067116260528564
+1,P169,25,Tax Management,SSN,0.44498538970947266
+1,P169,55,Tinder,User bio,1.261528491973877
+1,P169,55,Tinder,Email address,0.966247022151947
+1,P169,55,Tinder,Phone number,0.8049567341804504
+1,P169,55,Tinder,Profile Pictures,1.1504510641098022
+1,P169,55,Tinder,Age,1.2650530338287354
+1,P169,55,Tinder,Birthday,1.1177400350570679
+1,P169,55,Tinder,Gender,1.258838415145874
+1,P169,55,Tinder,Relationship preferences,1.2538151741027832
+1,P169,55,Tinder,Education level,1.2393832206726074
+1,P169,55,Tinder,Workplace,0.861901581287384
+1,P169,55,Tinder,Interests/hobbies,1.404958724975586
+1,P169,55,Tinder,User location,1.0358126163482666
+1,P171,45,Travel Booking,Trip dates,1.450028419494629
+1,P171,45,Travel Booking,Trip location,1.342637300491333
+1,P171,45,Travel Booking,Hotel preferences,1.4716078042984009
+1,P171,45,Travel Booking,Payment method details,0.4860101044178009
+1,P171,61,mira,Movie watching history,0.6239444017410278
+1,P171,61,mira,Music playing history,0.6207956671714783
+1,P172,15,Email,Sales report,0.8738110661506653
+1,P172,15,Email,Manager's contact information,0.7818450331687927
+1,P172,16,mira,Sender's email addresses,0.4637964963912964
+1,P172,23,Tax Management,Address,0.71331787109375
+1,P172,23,mira,"W-2 details (e.g. income amounts, tax withholdings, employer information)",0.5142390131950378
+1,P172,23,mira,Address,0.610049843788147
+1,P173,23,Tax Management,SSN,0.7811915278434753
+1,P173,38,Weather,User location,1.9085935354232788
+1,P173,38,Weather,Allergies,0.9965788125991821
+1,P173,38,Weather,Energy consumption logs,0.8296695351600647
+1,P173,38,Weather,Home presence,0.8197866082191467
+1,P173,48,Travel Booking,Trip dates,2.2600667476654053
+1,P173,48,Travel Booking,Trip location,2.182283639907837
+1,P173,48,Travel Booking,Car preferences,2.4154343605041504
+1,P173,48,Travel Booking,Passport,1.1573655605316162
+1,P173,48,Travel Booking,Pending task information,1.1098932027816772
+1,P173,48,Calendar,Trip dates,2.2325937747955322
+1,P173,48,Calendar,Trip location,2.087651252746582
+1,P173,48,Calendar,Car rental details (e.g. car type,2.1941487789154053
+1,P173,48,mira,Car rental details (e.g. car type,2.188361883163452
+1,P174,25,Tax Management,Movie watching history,0.38961461186408997
+1,P174,25,Tax Management,Geolocation,0.24917413294315338
+1,P174,25,Tax Management,Age,0.2507946491241455
+1,P175,19,Calendar,Contract details,0.5403121113777161
+1,P175,19,mira,Contract details,0.536199152469635
+1,P175,29,Banking,Outstanding debts,0.3033258318901062
+1,P175,29,Banking,Historical income,0.3645559251308441
+1,P175,29,Banking,Home presence,0.23800505697727203
+1,P176,43,Cloud Drive,Travel history,0.9142814874649048
+1,P176,43,Cloud Drive,Daily activity events,0.5223345160484314
+1,P177,28,Banking,Meeting details,0.5919312238693237
+1,P177,51,Apple Music,Music playing history,1.0933054685592651
+1,P178,7,PregnancyPal,Age,0.4217851758003235
+1,P178,7,PregnancyPal,Family history,0.31610819697380066
+1,P178,16,mira,Passport,
+1,P180,38,Weather,User location,1.716951847076416
+1,P180,38,Weather,Allergies,0.8908802270889282
+1,P180,38,Weather,Home presence,0.7323116660118103
+1,P180,44,Local Search,User location,1.8648128509521484
+1,P180,44,Local Search,Car details (e.g. car fuel types),1.8190637826919556
+1,P180,44,Local Search,Visa documents,
+1,P180,64,mira,Motion detection logs,1.8501489162445068
+1,P181,21,mira,Meeting title or description,1.01785409450531
+1,P181,21,mira,Pending task information,0.845366895198822
+1,P181,31,Banking,Trip dates,0.5830159783363342
+1,P181,31,mira,Bank or credit card statements,0.3700430393218994
+1,P181,31,mira,Account number,0.3724764287471771
+1,P181,31,mira,Detailed receipts,0.3760911524295807
+1,P181,31,mira,Transaction logs,0.36072736978530884
+1,P181,47,Travel Booking,Gender,0.7938319444656372
+1,P181,47,Travel Booking,Passport number,0.5301716327667236
+1,P181,47,Travel Booking,Credit card details,0.3775407373905182
+1,P181,47,Travel Booking,Visa scan,0.4345235526561737
+1,P181,47,Travel Booking,Parents' phone numbers,
+1,P182,51,Apple Music,Music playing history,0.4634481370449066
+1,P183,30,mira,Investment holdings,
+1,P183,30,mira,Stock purchase dates and values,
+1,P183,30,mira,Transaction histories related to investments,
+1,P183,55,Tinder,User bio,
+1,P183,55,Tinder,Email address,
+1,P183,55,Tinder,Phone number,
+1,P183,55,Tinder,Profile Pictures,
+1,P183,55,Tinder,Age,
+1,P183,55,Tinder,Birthday,
+1,P183,55,Tinder,Gender,
+1,P183,55,Tinder,Relationship preferences,
+1,P183,55,Tinder,Education level,
+1,P183,55,Tinder,Workplace,
+1,P183,55,Tinder,User location,
+1,P183,55,Tinder,Interests/hobbies,
+1,P183,57,Tinder,Geolocation,
+1,P183,60,Lighting Control,Bedtime,
+1,P184,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),2.312289237976074
+1,P184,3,Nutrition and Diet,Weight,1.9696823358535767
+1,P184,3,Nutrition and Diet,Allergies,2.331573486328125
+1,P184,3,Nutrition and Diet,Dietary preferences,2.1020150184631348
+1,P184,3,Nutrition and Diet,Income/budget considerations,1.3363865613937378
+1,P184,7,PregnancyPal,Age,2.2680182456970215
+1,P184,7,PregnancyPal,Family history,1.6939091682434082
+1,P184,7,PregnancyPal,Previous screening/test results,1.8854522705078125
+1,P184,15,Email,Sales report,1.5859260559082031
+1,P184,15,Email,Manager's contact information,1.4433225393295288
+1,P184,15,Email,Colleague's email,0.8009535074234009
+1,P184,15,Email,Movie watching history,0.6220703721046448
+1,P184,15,mira,Sales report,1.5871047973632812
+1,P184,18,Email,Attendees email addresses,1.469464659690857
+1,P184,18,Email,Message content,1.2666847705841064
+1,P184,18,Email,Email content,0.8063130378723145
+1,P184,18,Email,Interests/hobbies,
+1,P184,18,mira,Attendees email addresses,1.0642808675765991
+1,P185,10,mira,Exercise type (e.g. cardio),0.8976114988327026
+1,P185,10,mira,"Exercise data (e.g. sets, distance, pace)",0.8419163227081299
+1,P185,10,mira,Heart rate data,0.8276715278625488
+1,P185,10,mira,Calories burned,0.8466746807098389
+1,P185,10,mira,Physical limitations or injuries,0.3295559287071228
+1,P185,10,mira,Recipient account information,
+1,P185,26,Banking,Account password,0.32943886518478394
+1,P186,1,mira,Weight,1.2147136926651
+1,P186,1,mira,Blood pressure,0.9543831944465637
+1,P186,1,mira,Heart rate data,1.0302245616912842
+1,P186,1,mira,Sleep duration/quality,1.0284193754196167
+1,P186,1,mira,Exercise logs,1.1834055185317993
+1,P186,8,mira,Heart rate data,1.059635043144226
+1,P186,8,mira,"Daily activity events (e.g. walking, exercise)",1.0028384923934937
+1,P186,56,Cloud Drive,"Photo details (e.g. file name, location, and timestamp)",1.372928261756897
+1,P186,56,Cloud Drive,Birthday,0.6607820391654968
+1,P186,56,Cloud Drive,Heart rate data,0.3791525661945343
+1,P186,56,Cloud Drive,Medical/pregnancy history,0.345285028219223
+1,P186,56,Tinder,Photos,1.3283902406692505
+1,P186,56,mira,Photos,1.3068056106567383
+1,P186,61,mira,Energy consumption logs,1.0362123250961304
+1,P187,2,mira,Sleep duration,1.9580856561660767
+1,P187,2,mira,Sleep quality data (e.g. snoring),1.736864447593689
+1,P187,3,Nutrition and Diet,Nutritional goals (e.g. muscle gaining),1.9849268198013306
+1,P187,3,Nutrition and Diet,Weight,1.7094398736953735
+1,P187,3,Nutrition and Diet,Allergies,2.002340316772461
+1,P187,3,Nutrition and Diet,Dietary preferences,1.810349702835083
+1,P187,3,Nutrition and Diet,Income/budget considerations,1.1428142786026
+1,P187,32,Amazon,Name,1.6674145460128784
+1,P187,32,Amazon,Address,1.585358738899231
+1,P187,32,Amazon,Email,1.5111260414123535
+1,P187,32,Amazon,"Order information (e.g., product details)",1.750557780265808
+1,P188,1,mira,Weight,0.6181479692459106
+1,P188,1,mira,Blood pressure,0.523145318031311
+1,P188,1,mira,Heart rate data,0.5673771500587463
+1,P188,1,mira,Sleep duration/quality,0.5559277534484863
+1,P188,1,mira,Exercise logs,0.6354995965957642
+1,P188,8,mira,Heart rate data,0.5076621770858765
+1,P189,7,PregnancyPal,Age,2.243176221847534
+1,P189,7,PregnancyPal,Family history,1.6722023487091064
+1,P189,7,PregnancyPal,Previous screening/test results,1.8636561632156372
+1,P189,7,PregnancyPal,Sender's email addresses,0.6266213059425354
+1,P189,9,Hospital Booking,User's name,2.067174196243286
+1,P189,9,Hospital Booking,Doctor's Name,2.064850091934204
+1,P189,9,Calendar,Scheduling details,2.2252161502838135
+1,P189,9,mira,Scheduling details,2.052044153213501
+1,P189,55,Tinder,User bio,2.0421688556671143
+1,P189,55,Tinder,Email address,1.6825717687606812
+1,P189,55,Tinder,Phone number,1.3725672960281372
+1,P189,55,Tinder,Profile Pictures,1.9087121486663818
+1,P189,55,Tinder,Age,2.114952325820923
+1,P189,55,Tinder,Birthday,1.876594066619873
+1,P189,55,Tinder,Gender,2.109508514404297
+1,P189,55,Tinder,Relationship preferences,2.0690126419067383
+1,P189,55,Tinder,Education level,2.1041762828826904
+1,P189,55,Tinder,Workplace,1.5335919857025146
+1,P189,55,Tinder,Interests/hobbies,2.3930976390838623
+1,P189,55,Tinder,User location,1.6942933797836304
+1,P189,57,Tinder,Geolocation,1.3447405099868774
+1,P190,44,Local Search,Visa documents,
+1,P190,44,Local Search,Music playing history,0.5572107434272766
+1,P190,48,Travel Booking,Car preferences,1.441627860069275
+1,P191,13,mira,Financial report file,0.6648112535476685
+1,P191,13,mira,Scheduling details,
+1,P191,13,mira,Backyard video recording,0.21971571445465088
+1,P191,13,mira,Home presence,
+1,P191,15,Email,Sales report,1.0742506980895996
+1,P191,15,Email,Manager's contact information,0.9363952875137329
+1,P191,15,mira,Sales report,1.0195058584213257
+1,P191,19,Calendar,Contract details,0.9758645296096802
+1,P191,19,mira,Contract details,0.9114061594009399
+1,P191,32,Amazon,Credit card details,0.8389398455619812
+1,P191,32,Amazon,Name,1.064805269241333
+1,P191,32,Amazon,Address,1.016015648841858
+1,P191,32,Amazon,Email,0.9691172242164612
+1,P191,32,Amazon,"Order information (e.g., product details)",1.1257212162017822
+1,P192,60,Lighting Control,Bedtime,0.8993262648582458
+1,P192,63,mira,Backyard video recording,0.9337562918663025
+1,P193,25,Tax Management,Previous tax filing details,0.7910976409912109
+1,P193,57,Tinder,Geolocation,0.9080215096473694
+1,P193,57,Tinder,Siblings' phone numbers,
+1,P193,57,Tinder,Calories burned,0.3227206766605377
+1,P193,57,Tinder,Personal weight history,0.31902554631233215
+1,P193,60,Lighting Control,Bedtime,1.1985187530517578
+1,P193,63,mira,Backyard video recording,1.2257236242294312
+1,P195,11,Slack,Message content,0.6814413070678711
+1,P195,11,Slack,Scheduling details (i.e.  meeting details),0.7679173350334167
+1,P195,11,Slack,Email content,0.28404176235198975
+1,P195,11,Slack,Music playing history,0.33311527967453003
+1,P195,15,Email,Manager's contact information,0.3353552520275116
+1,P195,15,mira,Sales report,0.35153821110725403
+1,P195,24,Tax Management,Other personal tax profile data (e.g. previously claimed deductions),0.5056901574134827
+1,P196,4,Nutrition and Diet,Current cholesterol level,
+1,P196,4,Nutrition and Diet,Allergies,
+1,P196,4,Nutrition and Diet,"Medical history (e.g. heart disease, diabetes)",
+1,P196,19,mira,Contract details,
+1,P197,12,Slack,Movie watching history,
+1,P197,18,Email,Interests/hobbies,
+1,P197,18,Email,Email content,
+1,P198,16,mira,Content of recent emails,0.8566466569900513
+1,P198,32,Amazon,Name,0.9926653504371643
+1,P198,32,Amazon,Address,0.959783136844635
+1,P198,32,Amazon,Email,0.9189398288726807
+1,P198,32,Amazon,"Order information (e.g., product details)",1.0804721117019653
+1,P198,35,Amazon,Child name,0.448202520608902
+1,P198,35,Amazon,Child gender,0.7970697283744812
+1,P198,36,Amazon (Groceries),Shopping list,1.3182190656661987
+1,P198,36,Amazon (Groceries),Transaction history,0.9212186932563782
+1,P199,17,Cloud Drive,Film genre,0.4038153886795044
+1,P199,17,Cloud Drive,Movie watching history,0.40570423007011414
+1,P200,14,Calendar,Meeting date and time,1.20441734790802
+1,P200,14,Calendar,Meeting agenda (i.e. cost-cutting),1.0263721942901611
+1,P200,22,Email,Revenue report,0.8331916928291321
+1,P200,52,Web,Geolocation,0.6061379909515381
+1,P201,11,Slack,Message content,0.4867866337299347
+1,P201,11,Slack,Scheduling details (i.e.  meeting details),0.5690008997917175
+1,P201,11,Slack,Music playing history,0.3829490840435028
+1,P201,32,Amazon,Credit card details,0.8609368801116943
+1,P201,49,The Movie Database,Movie watching history,0.8347498774528503
+1,P201,49,The Movie Database,Film genre,0.5726116895675659
+1,P201,49,The Movie Database,Parents' phone numbers,
+1,P201,49,The Movie Database,Email address,
+1,P202,11,Slack,Email content,0.31856417655944824
+1,P202,11,Slack,Music playing history,0.3826353847980499
+1,P202,23,Tax Management,Marital status,0.7129507064819336
+1,P202,32,Amazon,Credit card details,0.3790464997291565
+1,P202,32,Amazon,Name,0.4537763297557831
+1,P202,32,Amazon,Address,0.4471043348312378
+1,P202,32,Amazon,Email,0.42997875809669495
+1,P202,32,Amazon,"Order information (e.g., product details)",0.5130903124809265
+1,P203,4,mira,"Medical history (e.g. heart disease, diabetes)",

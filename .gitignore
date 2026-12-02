@@ -26,6 +26,8 @@ Thumbs.db
 # Results and outputs (but keep README.md)
 results/*
 !results/README.md
+!results/cf_fold_1_scores.csv
+!results/cf_fold_1_metrics.json
 outputs/
 logs/
 *.log

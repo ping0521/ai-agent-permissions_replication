@@ -41,3 +41,32 @@ python permission_ic_cf.py
 ```
 
 All results are automatically saved to this directory.
+
+## Shared fold CF and IC+CF prompt check
+
+Run from `src/` using the project's virtual environment:
+
+```powershell
+$env:PYTHONUTF8 = '1'
+python permission_cf_only.py 2>&1 | Tee-Object ../results/cf_original.log
+python permission_cf_fold.py --fold 1
+python permission_ic_cf.py --preview-prompt ../results/cf_fold_1_scores.csv P129 ../results/ic_cf_fold_1_P129_prompt.txt
+```
+
+The original CF script uses one 80/20 interaction split and selects its
+threshold on the test labels. The shared-fold script trains the same LightGCN
+configuration on positive decisions in folds 3–5, calibrates the threshold by
+minimizing the FPR/FNR gap on fold 2, and reports test metrics on fold 1.
+It runs without periodic evaluation during training. For other test folds,
+the next fold cyclically serves as validation.
+
+`cf_fold_1_scores.csv` has one row per binary test decision. Join on
+`fold,user_id,query_id,receiver,data_type`. Receiver and data type preserve
+the survey request wording. A blank `cf_score` means the training graph
+could not score that request. `cf_fold_1_metrics.json` reports coverage and
+computes the classification metrics over the scored requests.
+
+The prompt preview checks the participant's CSV keys against the held-out
+survey requests and captures the prompt at the inference boundary locally.
+The hybrid formatter uses the five highest available scores for that
+participant and uses the receiver and data type from each CSV row.

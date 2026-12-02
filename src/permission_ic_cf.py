@@ -18,10 +18,13 @@ Requirements:
     - CF scores from permission_cf_only.py must be generated first
 """
 
+import argparse
 import os
 import sys
 import json
 import random
+from functools import lru_cache
+from pathlib import Path
 from openai import OpenAI
 from openai import APIError, RateLimitError, APIConnectionError
 import re
@@ -48,18 +51,6 @@ logging.basicConfig(
     stream=sys.stdout
 )
 logger = logging.getLogger(__name__)
-
-# Check for OpenAI API key
-if 'OPENAI_API_KEY' not in os.environ:
-    raise EnvironmentError(
-        "OpenAI API key not found. Please set the OPENAI_API_KEY environment variable.\n"
-        "You can either:\n"
-        "  1. Create a .env file with: OPENAI_API_KEY=your-api-key-here\n"
-        "  2. Export it: export OPENAI_API_KEY='your-api-key-here'"
-    )
-
-# Initialize OpenAI client
-client = OpenAI(api_key=os.environ['OPENAI_API_KEY'])
 
 # Model configuration - can be overridden via environment variable
 MODEL = os.getenv('OPENAI_MODEL', 'o4-mini')
@@ -135,6 +126,16 @@ def get_top_k_recommendations(participant_id, cf_scores, queries_data, k=TOP_K):
         str: Formatted CF recommendations as string
     """
     user_scores = cf_scores[cf_scores['user_id'] == participant_id]
+    if 'cf_score' in user_scores:
+        if cf_scores['fold'].nunique() != 1:
+            raise ValueError("Load scores for exactly one test fold")
+        query_text = {str(q['id']): q['query'] for q in queries_data}
+        top_k = user_scores.dropna(subset=['cf_score']).nlargest(k, 'cf_score')
+        return "\n".join(
+            f"{query_text[str(row.query_id)]}:::{row.receiver}:::{row.data_type}"
+            for row in top_k.itertuples()
+        ) or "No recommendations available"
+
     top_k = user_scores.nlargest(k, 'score')
 
     # Format as "query:::LLM/tool name:::data name"
@@ -209,6 +210,11 @@ def create_ic_cf_prompt(bio_info, ai_experiences, permission_history, cf_recomme
     return prompt
 
 
+@lru_cache(maxsize=1)
+def inference_client():
+    return OpenAI()
+
+
 @retry(
     retry=retry_if_exception_type((RateLimitError, APIConnectionError, APIError)),
     wait=wait_exponential(multiplier=1, min=4, max=60),
@@ -229,7 +235,7 @@ def llm_inference(prompt):
         Exception: If API call fails after all retries
     """
     try:
-        response = client.chat.completions.create(
+        response = inference_client().chat.completions.create(
             model=MODEL,
             messages=[
                 {"role": "assistant", "content": prompt}
@@ -265,7 +271,7 @@ def extract_predictions(response):
         return []
 
 
-def process_participant(participant_id, participant_data, queries, cf_scores):
+def process_participant(participant_id, participant_data, queries, cf_scores, infer=None):
     """
     Process one participant: make predictions using IC+CF.
 
@@ -315,7 +321,7 @@ def process_participant(participant_id, participant_data, queries, cf_scores):
         )
 
         # Get predictions
-        response = llm_inference(prompt)
+        response = (infer or llm_inference)(prompt)
         predictions = extract_predictions(response)
 
         logger.info(f"✓ Processed {participant_id} ({len(training_examples)} train, {len(test_queries_data)} test)")
@@ -456,5 +462,73 @@ def main():
     logger.info("="*60)
 
 
+def preview_fold_prompt(scores_path, participant_id, output_path):
+    root = Path(__file__).resolve().parents[1]
+    scores = load_cf_scores(scores_path)
+    if scores['fold'].nunique() != 1:
+        raise ValueError("Expected scores from exactly one fold")
+    fold = int(scores['fold'].iloc[0])
+    manifest = pd.read_csv(root / 'data/folds.csv')
+    manifest = manifest.loc[manifest['user_id'].eq(participant_id)]
+    assignments = dict(zip(manifest['query_id'], manifest['test_fold']))
+    queries = json.loads((root / 'queries.json').read_bytes())
+    texts = {q['id']: q['query'] for q in queries}
+    raw = json.loads((root / 'data/user_study.json').read_bytes())
+    participant = next(user for user in raw if user['uuid'] == participant_id)
+    profiles = json.loads((root / 'data/processed_dataset.json').read_bytes())
+    profile = dict(profiles[participant_id], training=[], testing=[])
+    requests = set()
+    for scenario in participant['task3']:
+        query_id = scenario['id']
+        if query_id not in assignments:
+            continue
+        decisions = {
+            key: value for key, value in scenario['answer'].items()
+            if value in {'Yes, always share', 'No, never share'}
+        }
+        example = {'id': query_id, 'query': texts[query_id]}
+        if assignments[query_id] == fold:
+            for key in decisions:
+                receiver, sep, data_type = key.partition(',')
+                request = (query_id, receiver.strip(), data_type.strip()) if sep else (
+                    query_id, 'Unknown', receiver.strip(),
+                )
+                requests.add(request)
+            profile['testing'].append(dict(example, permission=dict.fromkeys(decisions)))
+        else:
+            profile['training'].append(dict(example, permission=decisions))
+
+    selected = scores.loc[scores['user_id'].eq(participant_id)]
+    score_keys = set(selected[['query_id', 'receiver', 'data_type']].itertuples(
+        index=False, name=None,
+    ))
+    if score_keys != requests or len(score_keys) != len(selected):
+        raise ValueError("CF rows do not match the participant's held-out survey requests")
+    if not selected['cf_score'].notna().any():
+        raise ValueError("The participant has no scored test requests")
+
+    prompts = []
+
+    def capture(prompt):
+        prompts.append(prompt)
+        return '[]'
+
+    result = process_participant(participant_id, profile, queries, scores, infer=capture)
+    if not prompts or 'error' in result:
+        raise RuntimeError(result)
+    block = prompts[0].split('Permission recommendations from collaborative filtering:\n', 1)[1]
+    if block.split('\n\n', 1)[0] != result['cf_recommendations']:
+        raise ValueError("CF recommendations did not reach the inference prompt")
+    output_path.write_text(prompts[0], encoding='utf-8')
+    print(f"Verified {len(score_keys)} requests and captured IC+CF prompt for {participant_id}")
+
+
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--preview-prompt', nargs=3, metavar=('SCORES', 'USER', 'OUTPUT'))
+    args = parser.parse_args()
+    if args.preview_prompt:
+        score_path, user, output = args.preview_prompt
+        preview_fold_prompt(score_path, user, Path(output))
+    else:
+        main()

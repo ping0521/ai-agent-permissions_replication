@@ -69,7 +69,7 @@ LIGHTGCN_CONFIG = {
 }
 
 
-def load_interaction_data():
+def load_interaction_data(include_request_fields=False):
     """
     Load and prepare user-query interaction data.
 
@@ -80,17 +80,17 @@ def load_interaction_data():
         DataFrame: Interaction data with columns [userID, itemID, rating]
     """
     print("Loading user study data...")
-    with open('../data/user_study.json', 'r') as f:
+    with open('../data/user_study.json', 'r', encoding='utf-8') as f:
         users = json.load(f)
 
     # Load processed_dataset to get the 181 filtered participant IDs
-    with open('../data/processed_dataset.json', 'r') as f:
+    with open('../data/processed_dataset.json', 'r', encoding='utf-8') as f:
         processed_dataset = json.load(f)
 
     filtered_participant_ids = set(processed_dataset.keys())
     print(f"Using {len(filtered_participant_ids)} filtered participants (same as IC baselines)")
 
-    with open('../queries.json', 'r') as f:
+    with open('../queries.json', 'r', encoding='utf-8') as f:
         queries = json.load(f)
 
     # Build interaction matrix from Task 3 (permission preferences)
@@ -143,6 +143,12 @@ def load_interaction_data():
                     'itemID': item_key,
                     'rating': rating
                 })
+                if include_request_fields:
+                    interactions[-1].update(
+                        query_id=query_id,
+                        receiver=receiver,
+                        data_type=parts[1].strip() if len(parts) == 2 else data_type,
+                    )
 
     df = pd.DataFrame(interactions)
     print(f"Loaded {len(df)} interactions from {len(df['userID'].unique())} users and {len(queries)} queries")
@@ -150,13 +156,14 @@ def load_interaction_data():
     return df
 
 
-def train_lightgcn(train_data, test_data):
+def train_lightgcn(train_data, test_data=None):
     """
     Train LightGCN model.
 
     Args:
         train_data: Training interaction data
-        test_data: Test interaction data
+        test_data: Optional data for the original script's periodic evaluation.
+            Omit it to build the graph and ID mappings solely from training.
 
     Returns:
         LightGCN: Trained model
@@ -164,10 +171,10 @@ def train_lightgcn(train_data, test_data):
     print("\nPreparing model...")
 
     # Prepare hyperparameters
-    hparams = prepare_hparams(
-        None,
-        **LIGHTGCN_CONFIG
-    )
+    config = LIGHTGCN_CONFIG.copy()
+    if test_data is None:
+        config['eval_epoch'] = -1
+    hparams = prepare_hparams(None, **config)
 
     # Prepare data model
     data = ImplicitCF(train=train_data, test=test_data, seed=SEED)
